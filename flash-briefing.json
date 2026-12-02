@@ -1,30 +1,37 @@
 [
   {
-    "uid": "aws-news-devops-20261130-01-ecabf4b5744a5c1f",
-    "updateDate": "2026-11-30T23:58:58Z",
-    "titleText": "1. AWS CloudFormation e CDK expandem controles proativos gerenciados pela AWS para proteção de",
-    "mainText": "Notícia 1 de 4, impacto alto. AWS Cloud Formation e CDK expandem controles proativos gerenciados pela AWS para proteção de dados e continuidade de negócios. O AWS Cloud Formation e o AWS CDK agora oferecem suporte a 88 novos controles proativos gerenciados pela AWS para proteção de dados e continuidade dos negócios. Os controles ajudam seus desenvolvedores e agentes de IA que implantam com Cloud Formation e AWS CDK a evitar erros comuns de implantação, como exclusão de dados ou interrupção de um aplicativo em execução. A AWS já oferece controles proativos que você pode ativar para verificar os requisitos de segurança e conformidade. Por que importa: Afeta provisionamento e pipelines de deploy. Afeta camada de dados/persistência das aplicações. Sinais: Segurança.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+    "uid": "aws-news-devops-20261202-01-68f9e6adc8977d33",
+    "updateDate": "2026-12-02T08:40:52Z",
+    "titleText": "1. O modo operacional afiliado ao serviço agora está disponível para o AWS Private CA",
+    "mainText": "Notícia 1 de 5, impacto alto. O modo operacional afiliado ao serviço agora está disponível para o AWS Private CA. A AWS Private Certificate Authority (AWS Private CA) anuncia a disponibilidade geral de um modo operacional afiliado ao serviço para autoridades de certificação (CAs). Uma CA afiliada ao serviço é uma CA privada em sua conta da qual apenas um único serviço da AWS pode solicitar certificados e somente para os recursos aos quais a CA está associada. No lançamento, você pode usar uma CA afiliada ao serviço com AWS IAM para agentes, agora em versão prévia, para emitir credenciais X.509 de curta duração para suas cargas de trabalho a partir de uma CA de sua propriedade. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Toca na sua stack de observabilidade (métricas, logs e traces). Sinais: Disponibilidade geral (GA).",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/"
   },
   {
-    "uid": "aws-news-devops-20261130-02-06a0c96c5ea2fa49",
-    "updateDate": "2026-11-30T23:57:58Z",
-    "titleText": "2. Novos recursos do AWS Quick incluem integração Kiro e uma licença compartilhada",
-    "mainText": "Notícia 2 de 4, impacto baixo. Novos recursos do AWS Quick incluem integração Kiro e uma licença compartilhada. Hoje, a AWS lança uma integração mais profunda entre o AWS Quick e o Kiro, tornando mais fácil para cada usuário realizar seu melhor trabalho com a ferramenta certa para cada tarefa. Kiro é o sistema de engenharia agente para desenvolvedores que se preocupam com a qualidade. Pessoas que sabem de qual software sua equipe precisa podem planejar no aplicativo Quick desktop e, em seguida, contratar o Kiro para criar o software certo, sem explicar o contexto novamente. Por que importa: Relevância indireta: produtividade/IA, não infraestrutura. Mexe com postura de segurança/permissões - revise antes de propagar.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/"
+    "uid": "aws-news-devops-20261202-02-440cc15aab065bf4",
+    "updateDate": "2026-12-02T08:39:52Z",
+    "titleText": "2. AWS anuncia governança de custos de IA no AWS Billing and Cost Management",
+    "mainText": "Notícia 2 de 5, impacto médio. AWS anuncia governança de custos de IA no AWS Billing and Cost Management. O AWS Billing and Cost Management agora inclui governança de custos de IA, um recurso gratuito que mostra seus gastos com IA no Amazon Bédrock, AWS Quick e Kiro e oferece ferramentas para alertar quando os gastos atingem um limite definido por você. As cargas de trabalho de IA crescem de forma mais rápida e menos previsível do que as cargas de trabalho tradicionais na nuvem, e uma única solicitação pode se espalhar em muitas invocações de modelo. Com a governança de custos de IA, você pode ver os gastos em minutos e definir orçamentos que alertam você ou interrompem novos gastos antes que excedam seus limites. Por que importa: Tem efeito em custo/governança da conta. Mexe com postura de segurança/permissões - revise antes de propagar. Sinais: Custo / preço, Performance / limites.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/"
   },
   {
-    "uid": "aws-news-devops-20261130-03-25399461a5463106",
-    "updateDate": "2026-11-30T23:56:58Z",
-    "titleText": "3. AWS Interconnect - última milha agora está disponível para todos na AT&T",
-    "mainText": "Notícia 3 de 4, impacto baixo. AWS Interconnect - última milha agora está disponível para todos na AT&T. Hoje, a AWS anunciou a disponibilidade geral do AWS Interconnect - última milha com a AT&T. Agora você pode conectar seu data center, filial ou instalação de colocation à AWS por meio da rede da AT&T. AWS Interconnect - a última milha oferece conexões gerenciadas, privadas e resilientes com a AWS, para que você não precise solicitar conexões cruzadas ou configurar roteadores. Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia. Sinais: Disponibilidade geral (GA).",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/"
+    "uid": "aws-news-devops-20261202-03-b64365ad20e8baf0",
+    "updateDate": "2026-12-02T08:38:52Z",
+    "titleText": "3. A extensão Amazon Redshift para DuckDB traz escalabilidade de warehouse para SQL local",
+    "mainText": "Notícia 3 de 5, impacto médio. A extensão Amazon Redshift para DuckDB traz escalabilidade de warehouse para SQL local. O Amazon Redshift agora oferece a extensão Redshift para DuckDB, uma extensão de código aberto que permite executar o Amazon Redshift SQL a partir de uma sessão local do DuckDB. Os resultados da consulta retornam como relações DuckDB, para que você possa juntá-los aos arquivos Parquet e CSV locais na mesma instrução. A extensão funciona com clusters provisionados do Amazon Redshift e Amazon Redshift Serverless. Por que importa: Afeta camada de dados/persistência das aplicações. Impacta armazenamento, backup e retenção. Sinais: Performance / limites.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/"
   },
   {
-    "uid": "aws-news-devops-20261130-04-fb43089c537d5295",
-    "updateDate": "2026-11-30T23:55:58Z",
-    "titleText": "4. O AWS Quick agora detecta as mudanças no seu trabalho e acompanha como você faria (visualização)",
-    "mainText": "Notícia 4 de 4, impacto baixo. O AWS Quick agora detecta as mudanças no seu trabalho e acompanha como você faria (visualização). Hoje, a AWS anuncia que o AWS Quick agora auxilia proativamente nas mudanças que afetam seu trabalho, identificando o que é importante e fazendo o acompanhamento da maneira que você faria, sem precisar de aviso. O Quick já responde suas dúvidas e coleta suas atualizações no Feed, e agora também acompanha as mudanças importantes em reuniões que você perdeu ou tópicos em que não estava. Com o Quick mantendo você atualizado, os profissionais e líderes do conhecimento podem gastar menos tempo monitorando mudanças e mais tempo agindo. Por que importa: Anúncio geral da AWS, sem efeito direto no seu stack.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/"
+    "uid": "aws-news-devops-20261202-04-113f563b82d5acd3",
+    "updateDate": "2026-12-02T08:37:52Z",
+    "titleText": "4. Amazon Redshift Serverless agora permite executar SQL em segundos, sem configuração",
+    "mainText": "Notícia 4 de 5, impacto médio. Amazon Redshift Serverless agora permite executar SQL em segundos, sem configuração. O Amazon Redshift agora oferece uma nova experiência de configuração expressa sem servidor do Amazon Redshift que permite iniciar a execução do SQL em seus dados em cerca de dois segundos, sem necessidade de configuração de computação ou rede. Por meio de um endpoint regional gerenciado pelo serviço, você pode consultar dados registrados no AWS Glue Data Catalog, incluindo armazenamento gerenciado do Redshift registrado por meio de permissões federadas do Amazon Redshift, tabelas do Amazon S3 e dados do Amazon S3 em formatos abertos, como Apache Iceberg, Parquet, CSV e JSON. Por que importa: Afeta camada de dados/persistência das aplicações. Impacta armazenamento, backup e retenção.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/"
+  },
+  {
+    "uid": "aws-news-devops-20261202-05-793bca4d05c207e7",
+    "updateDate": "2026-12-02T08:36:52Z",
+    "titleText": "5. Amazon Athena desenvolvido com DuckDB, agora disponível em versão prévia",
+    "mainText": "Notícia 5 de 5, impacto médio. Amazon Athena desenvolvido com DuckDB, agora disponível em versão prévia. O Amazon Athena desenvolvido com DuckDB, agora em versão prévia, traz a velocidade e a simplicidade do DuckDB, o banco de dados analítico de código aberto, para o serviço de consulta totalmente gerenciado e sem servidor do Athena. As consultas agora são executadas até duas vezes mais rápido e custam até 50% menos em grandes conjuntos de dados em comparação com a versão 3 do Athena. O Athena pode espalhar uma única consulta por vários nós, retornando resultados em segundos em dezenas de terabytes de dados. Por que importa: Afeta camada de dados/persistência das aplicações. Ferramental de operação do dia a dia. Sinais: Performance / limites.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb"
   }
 ]
