@@ -1,7 +1,7 @@
 {
-  "uid": "aws-news-devops-resumo-20261203T1313",
-  "updateDate": "2026-12-03T13:13:18Z",
-  "titleText": "Novidades AWS para DevOps: ultimas 24h",
-  "mainText": "Encontrei 2 novidades da AWS nas últimas 24 horas, em ordem de impacto para o seu ambiente de DevOps. Notícia 1, impacto médio. Anúncio da ramificação de banco de dados para Amazon Aurora Postgre S Q L (visualização). Hoje, a AWS anuncia a visualização da ramificação de banco de dados para Amazon Aurora Postgre S Q L, permitindo que desenvolvedores e agentes de codificação de IA testem com segurança as alterações do banco de dados em relação aos dados de produção antes de Por que importa: Afeta camada de dados/persistência das aplicações. Mexe com postura de segurança/permissões - revise antes de propagar. Notícia 2, impacto baixo. A análise de risco de alteração de código do AWS Ops Agent já está disponível para todos. A análise de risco de alteração de código do AWS Ops Agent (anteriormente DevOps Agent) já está disponível para o público geral. Ele analisa alterações de código para riscos de produção antes de serem implantados, usando as dependências de código e a Por que importa: Toca na sua stack de observabilidade (métricas, logs e traces). Mexe com postura de segurança/permissões - revise antes de propagar. Sinais: Disponibilidade geral (GA), Performance / limites. Esse foi o resumo das novidades da AWS. Bom trabalho.",
+  "uid": "aws-news-devops-resumo-20261204T1939",
+  "updateDate": "2026-12-04T19:39:50Z",
+  "titleText": "Novidades AWS para DevOps: ultimas 48h",
+  "mainText": "Encontrei 1 novidade da AWS nas últimas 48 horas, em ordem de impacto para o seu ambiente de DevOps. Observação: não houve publicações nas últimas 24 horas, então ampliei a busca para 48 horas. Notícia 1, impacto médio. AWS Cloud WAN agora oferece suporte a simulação de política. AWS Cloud WAN agora oferece suporte a simulação de política. Você pode visualizar o impacto de uma alteração na política da rede principal antes de ela entrar em operação. À medida que as redes globais crescem entre regiões, segmentos e conexões híbridas, uma Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia. Esse foi o resumo das novidades da AWS. Bom trabalho.",
   "redirectionUrl": "https://aws.amazon.com/new/"
 }

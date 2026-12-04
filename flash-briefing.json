@@ -1,16 +1,9 @@
 [
   {
-    "uid": "aws-news-devops-20261203-01-6ba1805b15092e89",
-    "updateDate": "2026-12-03T13:13:18Z",
-    "titleText": "1. Anúncio da ramificação de banco de dados para Amazon Aurora PostgreSQL (visualização)",
-    "mainText": "Notícia 1 de 2, impacto médio. Anúncio da ramificação de banco de dados para Amazon Aurora Postgre S Q L (visualização). Hoje, a AWS anuncia a visualização da ramificação de banco de dados para Amazon Aurora Postgre S Q L, permitindo que desenvolvedores e agentes de codificação de IA testem com segurança as alterações do banco de dados em relação aos dados de produção antes de enviá-los. Com a ramificação, cada desenvolvedor, agente e solicitação pull pode obter sua própria ramificação isolada do banco de dados de produção para executar e validar migrações em paralelo, sem coordenar o acesso a um ambiente de teste compartilhado ou enfileirar-se um atrás do outro. Por que importa: Afeta camada de dados/persistência das aplicações. Mexe com postura de segurança/permissões - revise antes de propagar.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/"
-  },
-  {
-    "uid": "aws-news-devops-20261203-02-bc24e39c8703a9c1",
-    "updateDate": "2026-12-03T13:12:18Z",
-    "titleText": "2. A análise de risco de alteração de código do AWS Ops Agent já está disponível para todos",
-    "mainText": "Notícia 2 de 2, impacto baixo. A análise de risco de alteração de código do AWS Ops Agent já está disponível para todos. A análise de risco de alteração de código do AWS Ops Agent (anteriormente DevOps Agent) já está disponível para o público geral. Ele analisa alterações de código para riscos de produção antes de serem implantados, usando as dependências de código e a topologia de aplicação que o AWS Ops Agent aprende com seus repositórios e ambientes conectados. Você pode solicitar uma análise por meio de agentes personalizados, chat ou webhooks, ou ativar a análise automática de pull request para os repositórios de código dos seus desenvolvedores. Por que importa: Toca na sua stack de observabilidade (métricas, logs e traces). Mexe com postura de segurança/permissões - revise antes de propagar. Sinais: Disponibilidade geral (GA), Performance / limites.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/"
+    "uid": "aws-news-devops-20261204-01-79ee05ca6b5c4ca8",
+    "updateDate": "2026-12-04T19:39:50Z",
+    "titleText": "1. AWS Cloud WAN agora oferece suporte a simulação de política",
+    "mainText": "Notícia 1 de 1, impacto médio. AWS Cloud WAN agora oferece suporte a simulação de política. AWS Cloud WAN agora oferece suporte a simulação de política. Você pode visualizar o impacto de uma alteração na política da rede principal antes de ela entrar em operação. À medida que as redes globais crescem entre regiões, segmentos e conexões híbridas, uma atualização de política pode afetar a conectividade em todos os lugares. Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/"
   }
 ]
