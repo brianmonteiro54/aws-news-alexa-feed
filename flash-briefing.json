@@ -1,9 +1,9 @@
 [
   {
-    "uid": "aws-news-devops-20261204-01-79ee05ca6b5c4ca8",
-    "updateDate": "2026-12-04T19:39:50Z",
-    "titleText": "1. AWS Cloud WAN agora oferece suporte a simulação de política",
-    "mainText": "Notícia 1 de 1, impacto médio. AWS Cloud WAN agora oferece suporte a simulação de política. AWS Cloud WAN agora oferece suporte a simulação de política. Você pode visualizar o impacto de uma alteração na política da rede principal antes de ela entrar em operação. À medida que as redes globais crescem entre regiões, segmentos e conexões híbridas, uma atualização de política pode afetar a conectividade em todos os lugares. Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/"
+    "uid": "aws-news-devops-20261205-01-406ce1a17c58d534",
+    "updateDate": "2026-12-05T19:10:49Z",
+    "titleText": "1. AWS Interconnect - última milha agora está disponível em geral com Megaport",
+    "mainText": "Notícia 1 de 1, impacto baixo. AWS Interconnect - última milha agora está disponível em geral com Megaport. Hoje, a AWS anunciou a disponibilidade geral do AWS Interconnect - última milha com Megaport. Agora você pode conectar seu data center, filial ou instalação de colocation à AWS por meio da rede Megaport de mais de 1.200 data centers habilitados em 31 países. AWS Interconnect - a última milha oferece conexões gerenciadas, privadas e resilientes com a AWS, para que você não precise solicitar conexões cruzadas ou configurar roteadores. Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia. Sinais: Disponibilidade geral (GA).",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
   }
 ]

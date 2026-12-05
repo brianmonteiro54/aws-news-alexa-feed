@@ -1,7 +1,7 @@
 {
-  "uid": "aws-news-devops-resumo-20261204T1939",
-  "updateDate": "2026-12-04T19:39:50Z",
-  "titleText": "Novidades AWS para DevOps: ultimas 48h",
-  "mainText": "Encontrei 1 novidade da AWS nas últimas 48 horas, em ordem de impacto para o seu ambiente de DevOps. Observação: não houve publicações nas últimas 24 horas, então ampliei a busca para 48 horas. Notícia 1, impacto médio. AWS Cloud WAN agora oferece suporte a simulação de política. AWS Cloud WAN agora oferece suporte a simulação de política. Você pode visualizar o impacto de uma alteração na política da rede principal antes de ela entrar em operação. À medida que as redes globais crescem entre regiões, segmentos e conexões híbridas, uma Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia. Esse foi o resumo das novidades da AWS. Bom trabalho.",
+  "uid": "aws-news-devops-resumo-20261205T1910",
+  "updateDate": "2026-12-05T19:10:49Z",
+  "titleText": "Novidades AWS para DevOps: ultimas 24h",
+  "mainText": "Encontrei 1 novidade da AWS nas últimas 24 horas, em ordem de impacto para o seu ambiente de DevOps. Notícia 1, impacto baixo. AWS Interconnect - última milha agora está disponível em geral com Megaport. Hoje, a AWS anunciou a disponibilidade geral do AWS Interconnect - última milha com Megaport. Agora você pode conectar seu data center, filial ou instalação de colocation à AWS por meio da rede Megaport de mais de 1.200 data centers habilitados em 31 países Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia. Sinais: Disponibilidade geral (GA). Esse foi o resumo das novidades da AWS. Bom trabalho.",
   "redirectionUrl": "https://aws.amazon.com/new/"
 }
