@@ -1,9 +1,16 @@
 [
   {
-    "uid": "aws-news-devops-20261205-01-406ce1a17c58d534",
-    "updateDate": "2026-12-05T19:10:49Z",
-    "titleText": "1. AWS Interconnect - última milha agora está disponível em geral com Megaport",
-    "mainText": "Notícia 1 de 1, impacto baixo. AWS Interconnect - última milha agora está disponível em geral com Megaport. Hoje, a AWS anunciou a disponibilidade geral do AWS Interconnect - última milha com Megaport. Agora você pode conectar seu data center, filial ou instalação de colocation à AWS por meio da rede Megaport de mais de 1.200 data centers habilitados em 31 países. AWS Interconnect - a última milha oferece conexões gerenciadas, privadas e resilientes com a AWS, para que você não precise solicitar conexões cruzadas ou configurar roteadores. Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia. Sinais: Disponibilidade geral (GA).",
+    "uid": "aws-news-devops-20261206-01-2d5ed4bb7e11fb93",
+    "updateDate": "2026-12-06T19:08:27Z",
+    "titleText": "1. GLM 5.4 da Z.ai agora está disponível no Amazon Bedrock",
+    "mainText": "Notícia 1 de 2, impacto baixo. GLM 5.4 da Z.ai agora está disponível no Amazon Bédrock. O Amazon Bédrock agora oferece suporte ao GLM 5.4 da Z.ai, um modelo que estende a codificação além do desenvolvimento de software tradicional para tarefas como construção de jogos, criação de vídeos e design de modelos 3D e mecânicos. Os clientes que usam o GLM 5.4 no Amazon Bédrock obtêm o modelo principal mais recente da Z.ai com a postura de segurança e conformidade da AWS. GLM 5.4 é o primeiro modelo da Z.ai construído em uma arquitetura Loop Transformer. Por que importa: Relevância indireta: produtividade/IA, não infraestrutura. Sinais: Segurança, Disponibilidade geral (GA).",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/"
+  },
+  {
+    "uid": "aws-news-devops-20261206-02-406ce1a17c58d534",
+    "updateDate": "2026-12-06T19:07:27Z",
+    "titleText": "2. AWS Interconnect - última milha agora está disponível em geral com Megaport",
+    "mainText": "Notícia 2 de 2, impacto baixo. AWS Interconnect - última milha agora está disponível em geral com Megaport. Hoje, a AWS anunciou a disponibilidade geral do AWS Interconnect - última milha com Megaport. Agora você pode conectar seu data center, filial ou instalação de colocation à AWS por meio da rede Megaport de mais de 1.200 data centers habilitados em 31 países. AWS Interconnect - a última milha oferece conexões gerenciadas, privadas e resilientes com a AWS, para que você não precise solicitar conexões cruzadas ou configurar roteadores. Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia. Sinais: Disponibilidade geral (GA).",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
   }
 ]

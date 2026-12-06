@@ -1,7 +1,7 @@
 {
-  "uid": "aws-news-devops-resumo-20261205T1910",
-  "updateDate": "2026-12-05T19:10:49Z",
-  "titleText": "Novidades AWS para DevOps: ultimas 24h",
-  "mainText": "Encontrei 1 novidade da AWS nas últimas 24 horas, em ordem de impacto para o seu ambiente de DevOps. Notícia 1, impacto baixo. AWS Interconnect - última milha agora está disponível em geral com Megaport. Hoje, a AWS anunciou a disponibilidade geral do AWS Interconnect - última milha com Megaport. Agora você pode conectar seu data center, filial ou instalação de colocation à AWS por meio da rede Megaport de mais de 1.200 data centers habilitados em 31 países Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia. Sinais: Disponibilidade geral (GA). Esse foi o resumo das novidades da AWS. Bom trabalho.",
+  "uid": "aws-news-devops-resumo-20261206T1908",
+  "updateDate": "2026-12-06T19:08:27Z",
+  "titleText": "Novidades AWS para DevOps: ultimas 48h",
+  "mainText": "Encontrei 2 novidades da AWS nas últimas 48 horas, em ordem de impacto para o seu ambiente de DevOps. Observação: não houve publicações nas últimas 24 horas, então ampliei a busca para 48 horas. Notícia 1, impacto baixo. GLM 5.4 da Z.ai agora está disponível no Amazon Bédrock. O Amazon Bédrock agora oferece suporte ao GLM 5.4 da Z.ai, um modelo que estende a codificação além do desenvolvimento de software tradicional para tarefas como construção de jogos, criação de vídeos e design de modelos 3D e mecânicos. Os clientes que usam o Por que importa: Relevância indireta: produtividade/IA, não infraestrutura. Sinais: Segurança, Disponibilidade geral (GA). Notícia 2, impacto baixo. AWS Interconnect - última milha agora está disponível em geral com Megaport. Hoje, a AWS anunciou a disponibilidade geral do AWS Interconnect - última milha com Megaport. Agora você pode conectar seu data center, filial ou instalação de colocation à AWS por meio da rede Megaport de mais de 1.200 data centers habilitados em 31 países Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia. Sinais: Disponibilidade geral (GA). Esse foi o resumo das novidades da AWS. Bom trabalho.",
   "redirectionUrl": "https://aws.amazon.com/new/"
 }
