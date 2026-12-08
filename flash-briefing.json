@@ -1,37 +1,37 @@
 [
   {
-    "uid": "aws-news-devops-20261208-01-ec5ffeaebbe7b321",
-    "updateDate": "2026-12-08T00:25:05Z",
-    "titleText": "1. AWS Quick apresenta conjuntos de dados de uso para observabilidade em toda a organização",
-    "mainText": "Notícia 1 de 5, impacto alto. AWS Quick apresenta conjuntos de dados de uso para observabilidade em toda a organização. O AWS Quick agora fornece conjuntos de dados de uso que ajudam os administradores a monitorar a adoção e o consumo de recursos em toda a organização. Com conjuntos de dados de uso, os administradores podem entender quem usa o Quick, como o uso se compara no desktop e na web, como as horas dos agentes são consumidas pelo serviço e como os usuários avaliam as respostas. Isso dá às organizações a visibilidade necessária para relatórios de uso, planejamento de recursos e alocação de custos internos. Por que importa: Toca na sua stack de observabilidade (métricas, logs e traces). Mexe com postura de segurança/permissões - revise antes de propagar.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/"
+    "uid": "aws-news-devops-20261208-01-f2fa773850694382",
+    "updateDate": "2026-12-08T22:17:10Z",
+    "titleText": "1. Amazon RDS for MySQL anuncia versões secundárias de suporte estendido do Amazon RDS",
+    "mainText": "Notícia 1 de 5, impacto alto. Amazon RDS for My S Q L anuncia versões secundárias de suporte estendido do Amazon RDS 5.7.44-rds.20261202 e 8.0.46-rds.20261202. O Amazon Relational Database Service (RDS) para My S Q L anuncia as versões secundárias 5.7.44-rds.20261202 e 8.0.46-rds.20261202 do Amazon RDS Extended Support. Para obter mais detalhes, consulte as notas de versão do Amazon RDS para My S Q L. O suporte estendido do Amazon RDS oferece até três anos adicionais de correções para vulnerabilidades e exposições comuns (CVE) críticas e bugs além da data de término do suporte padrão de uma versão principal, proporcionando mais tempo para atualizar para uma nova versão principal. Por que importa: Pede ação sua: fim de suporte / deprecação. Afeta camada de dados/persistência das aplicações. Afeta provisionamento e pipelines de deploy. Sinais: Segurança, Nova versão suportada.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/"
   },
   {
-    "uid": "aws-news-devops-20261208-02-8d577a635fb2f65a",
-    "updateDate": "2026-12-08T00:24:05Z",
-    "titleText": "2. AWS Direct Connect anuncia novo local perto de Columbus, Ohio",
-    "mainText": "Notícia 2 de 5, impacto médio. AWS Direct Connect anuncia novo local perto de Columbus, Ohio. Hoje, a AWS anunciou um novo local do AWS Direct Connect no data center Edged, perto de Columbus, Ohio. Este é o segundo local do Direct Connect em Ohio. A partir desse local, você pode estabelecer acesso de rede direto e privado a todas as regiões públicas da AWS (exceto aquelas na China), regiões AWS GovCloud (EUA) e zonas locais da AWS. Por que importa: Impacta topologia de rede e exposição de serviços. Mexe com postura de segurança/permissões - revise antes de propagar.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/"
+    "uid": "aws-news-devops-20261208-02-ca4ad1c516834f9a",
+    "updateDate": "2026-12-08T22:16:10Z",
+    "titleText": "2. Amazon S3 Tables agora oferece suporte a métricas do CloudWatch para replicação de tabelas",
+    "mainText": "Notícia 2 de 5, impacto alto. Amazon S3 Tables agora oferece suporte a métricas do Cloud Watch para replicação de tabelas. As tabelas do Amazon S3 agora oferecem suporte a métricas do Amazon Cloud Watch para replicação de tabelas, para que você possa acompanhar a atualização de cada tabela de réplica, com métricas atualizadas a cada minuto. Com as métricas de replicação do Amazon S3 Tables, agora você pode monitorar a latência de replicação, atualizações de tabelas com replicação pendente e se as atualizações de tabelas foram replicadas com sucesso. Você pode visualizar métricas de replicação para uma única tabela ou agregadas em um namespace ou bucket de tabela. Por que importa: Toca na sua stack de observabilidade (métricas, logs e traces). Impacta armazenamento, backup e retenção.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/"
   },
   {
-    "uid": "aws-news-devops-20261208-03-9cb9d5569c3d11c9",
-    "updateDate": "2026-12-08T00:23:05Z",
-    "titleText": "3. Instâncias U7i de alta memória do Amazon EC2 agora disponíveis na região AWS Ásia-Pacífico (Nova",
-    "mainText": "Notícia 3 de 5, impacto médio. Instâncias U7i de alta memória do Amazon EC2 agora disponíveis na região AWS Ásia-Pacífico (Nova Zelândia). As instâncias U7in-16TB de alta memória do Amazon EC2 (u7in-16tb.224xlarge) já estão disponíveis na região AWS Ásia-Pacífico (Nova Zelândia). As instâncias U7i fazem parte da 7ª geração da AWS e são equipadas com processadores escaláveis Intel Xeon de quarta geração personalizados (Sapphire Rapids). As instâncias U7in-16TB oferecem 16 TiB de memória DDR5, permitindo que os clientes dimensionem a taxa de transferência do processamento de transações em um ambiente de dados em rápido crescimento. Por que importa: Afeta a camada de compute e capacidade dos nós. Afeta camada de dados/persistência das aplicações. Sinais: Performance / limites.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/"
+    "uid": "aws-news-devops-20261208-03-f6abbe5ccc578269",
+    "updateDate": "2026-12-08T22:15:10Z",
+    "titleText": "3. Os corretores do Amazon MSK Express agora oferecem suporte à API Apache Kafka DeleteRecords",
+    "mainText": "Notícia 3 de 5, impacto médio. Os corretores do Amazon MSK Express agora oferecem suporte à API Apache Kafka DeleteRecords. O Amazon Managed Streaming for Apache Kafka (Amazon MSK) agora oferece suporte à API DeleteRecords em corretores Express. A API DeleteRecords permite que os aplicativos excluam registros antes de um deslocamento especificado em uma partição de tópico. Isso permite que os clientes reduzam os custos de armazenamento removendo dados que foram consumidos por aplicativos downstream. Por que importa: Afeta funções serverless e o barramento de eventos/filas. Sinais: Custo / preço, Performance / limites, API / automação.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/"
   },
   {
-    "uid": "aws-news-devops-20261208-04-4c79613549d112b4",
-    "updateDate": "2026-12-08T00:22:05Z",
-    "titleText": "4. A durabilidade do Amazon ElastiCache for Valkey já está disponível na AWS European Sovereign",
-    "mainText": "Notícia 4 de 5, impacto médio. A durabilidade do Amazon ElastiCache for Val key já está disponível na AWS European Sovereign Cloud. A durabilidade do Amazon ElastiCache for Val key já está disponível na região AWS European Sovereign Cloud (Alemanha). Com durabilidade, você pode usar o ElastiCache para cargas de trabalho que precisam de latência de leitura de microssegundos e não toleram perda de dados, ao mesmo tempo em que atendem às necessidades de residência de dados, autonomia operacional e resiliência da Nuvem Soberana Europeia da AWS. A durabilidade do ElastiCache armazena seus dados em um log transacional Multi-AZ, que oferece suporte a failover rápido, recuperação e reinicializações de nós. Por que importa: Afeta camada de dados/persistência das aplicações. Ferramental de operação do dia a dia. Sinais: Custo / preço.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+    "uid": "aws-news-devops-20261208-04-e39d1fd2c183daa0",
+    "updateDate": "2026-12-08T22:14:10Z",
+    "titleText": "4. AWS Organizations introduz verificação única de senha para aceitar convites de contas",
+    "mainText": "Notícia 4 de 5, impacto médio. AWS Organizations introduz verificação única de senha para aceitar convites de contas. O AWS Organizations agora oferece suporte à verificação de senha única (OTP) para aceitar convites de contas. Com a verificação OTP, uma conta ingressa em uma organização somente depois que alguém com acesso ao endereço de e-mail principal da conta aprovar o convite. Isso ajuda a proteger suas contas contra transferências não autorizadas entre organizações. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Ferramental de operação do dia a dia.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/"
   },
   {
-    "uid": "aws-news-devops-20261208-05-9b38d87bed54e1f4",
-    "updateDate": "2026-12-08T00:21:05Z",
-    "titleText": "5. Pesquisa na Web no Amazon Bedrock agora disponível para modelos OpenAI GPT no endpoint",
-    "mainText": "Notícia 5 de 5, impacto baixo. Pesquisa na Web no Amazon Bédrock agora disponível para modelos OpenAI GPT no endpoint bedrock-runtime. Hoje, a pesquisa na Web no Amazon Bédrock está disponível no endpoint bedrock-runtime para todos os modelos de fronteira OpenAI GPT compatíveis com Bédrock. A pesquisa na Web no Amazon Bédrock já funciona com o endpoint bedrock-mantle. Agora você pode adicionar web grounding a aplicativos executados em bedrock-runtime, sem alternar endpoints, e usá-lo com inferência entre regiões para rotear solicitações entre regiões da AWS para obter maior produtividade. Por que importa: Relevância indireta: produtividade/IA, não infraestrutura. Toca na sua stack de observabilidade (métricas, logs e traces). Sinais: Disponibilidade geral (GA), Performance / limites.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/"
+    "uid": "aws-news-devops-20261208-05-3117ebd322b5386d",
+    "updateDate": "2026-12-08T22:13:10Z",
+    "titleText": "5. Amazon Aurora agora oferece suporte ao PostgreSQL 19.0 no ambiente de visualização de banco de",
+    "mainText": "Notícia 5 de 5, impacto médio. Amazon Aurora agora oferece suporte ao Postgre S Q L 19.0 no ambiente de visualização de banco de dados do Amazon RDS. A partir de hoje, o Amazon Aurora Postgre S Q L-Compatible Edition 19.0 está disponível no Amazon RDS Database Preview Environment, permitindo avaliar o Postgre S Q L 19.0 no Amazon Aurora Postgre S Q L-Compatible Edition. Esta visualização oferece suporte à extensão pg_textsearch de código aberto e grupos de dados. Por que importa: Afeta camada de dados/persistência das aplicações. Mexe com postura de segurança/permissões - revise antes de propagar.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/"
   }
 ]
