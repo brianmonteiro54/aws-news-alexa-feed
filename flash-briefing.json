@@ -1,16 +1,37 @@
 [
   {
-    "uid": "aws-news-devops-20261206-01-2d5ed4bb7e11fb93",
-    "updateDate": "2026-12-06T19:08:27Z",
-    "titleText": "1. GLM 5.4 da Z.ai agora está disponível no Amazon Bedrock",
-    "mainText": "Notícia 1 de 2, impacto baixo. GLM 5.4 da Z.ai agora está disponível no Amazon Bédrock. O Amazon Bédrock agora oferece suporte ao GLM 5.4 da Z.ai, um modelo que estende a codificação além do desenvolvimento de software tradicional para tarefas como construção de jogos, criação de vídeos e design de modelos 3D e mecânicos. Os clientes que usam o GLM 5.4 no Amazon Bédrock obtêm o modelo principal mais recente da Z.ai com a postura de segurança e conformidade da AWS. GLM 5.4 é o primeiro modelo da Z.ai construído em uma arquitetura Loop Transformer. Por que importa: Relevância indireta: produtividade/IA, não infraestrutura. Sinais: Segurança, Disponibilidade geral (GA).",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/"
+    "uid": "aws-news-devops-20261208-01-ec5ffeaebbe7b321",
+    "updateDate": "2026-12-08T00:25:05Z",
+    "titleText": "1. AWS Quick apresenta conjuntos de dados de uso para observabilidade em toda a organização",
+    "mainText": "Notícia 1 de 5, impacto alto. AWS Quick apresenta conjuntos de dados de uso para observabilidade em toda a organização. O AWS Quick agora fornece conjuntos de dados de uso que ajudam os administradores a monitorar a adoção e o consumo de recursos em toda a organização. Com conjuntos de dados de uso, os administradores podem entender quem usa o Quick, como o uso se compara no desktop e na web, como as horas dos agentes são consumidas pelo serviço e como os usuários avaliam as respostas. Isso dá às organizações a visibilidade necessária para relatórios de uso, planejamento de recursos e alocação de custos internos. Por que importa: Toca na sua stack de observabilidade (métricas, logs e traces). Mexe com postura de segurança/permissões - revise antes de propagar.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/"
   },
   {
-    "uid": "aws-news-devops-20261206-02-406ce1a17c58d534",
-    "updateDate": "2026-12-06T19:07:27Z",
-    "titleText": "2. AWS Interconnect - última milha agora está disponível em geral com Megaport",
-    "mainText": "Notícia 2 de 2, impacto baixo. AWS Interconnect - última milha agora está disponível em geral com Megaport. Hoje, a AWS anunciou a disponibilidade geral do AWS Interconnect - última milha com Megaport. Agora você pode conectar seu data center, filial ou instalação de colocation à AWS por meio da rede Megaport de mais de 1.200 data centers habilitados em 31 países. AWS Interconnect - a última milha oferece conexões gerenciadas, privadas e resilientes com a AWS, para que você não precise solicitar conexões cruzadas ou configurar roteadores. Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia. Sinais: Disponibilidade geral (GA).",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+    "uid": "aws-news-devops-20261208-02-8d577a635fb2f65a",
+    "updateDate": "2026-12-08T00:24:05Z",
+    "titleText": "2. AWS Direct Connect anuncia novo local perto de Columbus, Ohio",
+    "mainText": "Notícia 2 de 5, impacto médio. AWS Direct Connect anuncia novo local perto de Columbus, Ohio. Hoje, a AWS anunciou um novo local do AWS Direct Connect no data center Edged, perto de Columbus, Ohio. Este é o segundo local do Direct Connect em Ohio. A partir desse local, você pode estabelecer acesso de rede direto e privado a todas as regiões públicas da AWS (exceto aquelas na China), regiões AWS GovCloud (EUA) e zonas locais da AWS. Por que importa: Impacta topologia de rede e exposição de serviços. Mexe com postura de segurança/permissões - revise antes de propagar.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/"
+  },
+  {
+    "uid": "aws-news-devops-20261208-03-9cb9d5569c3d11c9",
+    "updateDate": "2026-12-08T00:23:05Z",
+    "titleText": "3. Instâncias U7i de alta memória do Amazon EC2 agora disponíveis na região AWS Ásia-Pacífico (Nova",
+    "mainText": "Notícia 3 de 5, impacto médio. Instâncias U7i de alta memória do Amazon EC2 agora disponíveis na região AWS Ásia-Pacífico (Nova Zelândia). As instâncias U7in-16TB de alta memória do Amazon EC2 (u7in-16tb.224xlarge) já estão disponíveis na região AWS Ásia-Pacífico (Nova Zelândia). As instâncias U7i fazem parte da 7ª geração da AWS e são equipadas com processadores escaláveis Intel Xeon de quarta geração personalizados (Sapphire Rapids). As instâncias U7in-16TB oferecem 16 TiB de memória DDR5, permitindo que os clientes dimensionem a taxa de transferência do processamento de transações em um ambiente de dados em rápido crescimento. Por que importa: Afeta a camada de compute e capacidade dos nós. Afeta camada de dados/persistência das aplicações. Sinais: Performance / limites.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/"
+  },
+  {
+    "uid": "aws-news-devops-20261208-04-4c79613549d112b4",
+    "updateDate": "2026-12-08T00:22:05Z",
+    "titleText": "4. A durabilidade do Amazon ElastiCache for Valkey já está disponível na AWS European Sovereign",
+    "mainText": "Notícia 4 de 5, impacto médio. A durabilidade do Amazon ElastiCache for Val key já está disponível na AWS European Sovereign Cloud. A durabilidade do Amazon ElastiCache for Val key já está disponível na região AWS European Sovereign Cloud (Alemanha). Com durabilidade, você pode usar o ElastiCache para cargas de trabalho que precisam de latência de leitura de microssegundos e não toleram perda de dados, ao mesmo tempo em que atendem às necessidades de residência de dados, autonomia operacional e resiliência da Nuvem Soberana Europeia da AWS. A durabilidade do ElastiCache armazena seus dados em um log transacional Multi-AZ, que oferece suporte a failover rápido, recuperação e reinicializações de nós. Por que importa: Afeta camada de dados/persistência das aplicações. Ferramental de operação do dia a dia. Sinais: Custo / preço.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+  },
+  {
+    "uid": "aws-news-devops-20261208-05-9b38d87bed54e1f4",
+    "updateDate": "2026-12-08T00:21:05Z",
+    "titleText": "5. Pesquisa na Web no Amazon Bedrock agora disponível para modelos OpenAI GPT no endpoint",
+    "mainText": "Notícia 5 de 5, impacto baixo. Pesquisa na Web no Amazon Bédrock agora disponível para modelos OpenAI GPT no endpoint bedrock-runtime. Hoje, a pesquisa na Web no Amazon Bédrock está disponível no endpoint bedrock-runtime para todos os modelos de fronteira OpenAI GPT compatíveis com Bédrock. A pesquisa na Web no Amazon Bédrock já funciona com o endpoint bedrock-mantle. Agora você pode adicionar web grounding a aplicativos executados em bedrock-runtime, sem alternar endpoints, e usá-lo com inferência entre regiões para rotear solicitações entre regiões da AWS para obter maior produtividade. Por que importa: Relevância indireta: produtividade/IA, não infraestrutura. Toca na sua stack de observabilidade (métricas, logs e traces). Sinais: Disponibilidade geral (GA), Performance / limites.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/"
   }
 ]
