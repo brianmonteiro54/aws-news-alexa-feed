@@ -1,37 +1,37 @@
 [
   {
-    "uid": "aws-news-devops-20261208-01-f2fa773850694382",
-    "updateDate": "2026-12-08T22:17:10Z",
-    "titleText": "1. Amazon RDS for MySQL anuncia versões secundárias de suporte estendido do Amazon RDS",
-    "mainText": "Notícia 1 de 5, impacto alto. Amazon RDS for My S Q L anuncia versões secundárias de suporte estendido do Amazon RDS 5.7.44-rds.20261202 e 8.0.46-rds.20261202. O Amazon Relational Database Service (RDS) para My S Q L anuncia as versões secundárias 5.7.44-rds.20261202 e 8.0.46-rds.20261202 do Amazon RDS Extended Support. Para obter mais detalhes, consulte as notas de versão do Amazon RDS para My S Q L. O suporte estendido do Amazon RDS oferece até três anos adicionais de correções para vulnerabilidades e exposições comuns (CVE) críticas e bugs além da data de término do suporte padrão de uma versão principal, proporcionando mais tempo para atualizar para uma nova versão principal. Por que importa: Pede ação sua: fim de suporte / deprecação. Afeta camada de dados/persistência das aplicações. Afeta provisionamento e pipelines de deploy. Sinais: Segurança, Nova versão suportada.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/"
+    "uid": "aws-news-devops-20261210-01-caa53195a00ca159",
+    "updateDate": "2026-12-10T01:23:10Z",
+    "titleText": "1. Amazon EKS Cluster Insights agora fornece status de nó de trabalho de rotação de CA",
+    "mainText": "Notícia 1 de 5, impacto alto. Amazon EKS Cluster Insights agora fornece status de nó de trabalho de rotação de CA. O Amazon Elastic Kubernetes Service (Amazon EKS) agora inclui um insight de cluster que mostra se os nós do trabalhador estão prontos para uma rotação de autoridade de certificação (CA). O Cluster Insights verifica automaticamente os clusters do Amazon EKS em busca de problemas que possam afetar operações e atualizações. O novo insight ajuda as equipes da plataforma a manter os nós de trabalho conectados durante uma rotação de CA do cluster. Por que importa: Mexe direto com seus clusters Kubernetes/EKS. Impacta o plano de execução de containers (ECS/ECR/Fárgate). Sinais: Custo / preço.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/"
   },
   {
-    "uid": "aws-news-devops-20261208-02-ca4ad1c516834f9a",
-    "updateDate": "2026-12-08T22:16:10Z",
-    "titleText": "2. Amazon S3 Tables agora oferece suporte a métricas do CloudWatch para replicação de tabelas",
-    "mainText": "Notícia 2 de 5, impacto alto. Amazon S3 Tables agora oferece suporte a métricas do Cloud Watch para replicação de tabelas. As tabelas do Amazon S3 agora oferecem suporte a métricas do Amazon Cloud Watch para replicação de tabelas, para que você possa acompanhar a atualização de cada tabela de réplica, com métricas atualizadas a cada minuto. Com as métricas de replicação do Amazon S3 Tables, agora você pode monitorar a latência de replicação, atualizações de tabelas com replicação pendente e se as atualizações de tabelas foram replicadas com sucesso. Você pode visualizar métricas de replicação para uma única tabela ou agregadas em um namespace ou bucket de tabela. Por que importa: Toca na sua stack de observabilidade (métricas, logs e traces). Impacta armazenamento, backup e retenção.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/"
+    "uid": "aws-news-devops-20261210-02-e3c31d04fd54f076",
+    "updateDate": "2026-12-10T01:22:10Z",
+    "titleText": "2. AWS Direct Connect anuncia comunidades BGP de sinalização de manutenção",
+    "mainText": "Notícia 2 de 5, impacto alto. AWS Direct Connect anuncia comunidades BGP de sinalização de manutenção. O AWS Direct Connect agora sinaliza eventos de manutenção planejados usando comunidades BGP, oferecendo aos clientes um gatilho explícito para fazer failover do tráfego antes que as rotas sejam retiradas. Anteriormente, o Direct Connect acrescentava o caminho AS antes da manutenção, mas isso nem sempre era suficiente para deslocar o tráfego, especialmente quando os clientes usavam o caminho AS como prefixo em comprimentos variados em suas próprias redes. Por que importa: Pede ação sua: fim de suporte / deprecação. Impacta topologia de rede e exposição de serviços.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/"
   },
   {
-    "uid": "aws-news-devops-20261208-03-f6abbe5ccc578269",
-    "updateDate": "2026-12-08T22:15:10Z",
-    "titleText": "3. Os corretores do Amazon MSK Express agora oferecem suporte à API Apache Kafka DeleteRecords",
-    "mainText": "Notícia 3 de 5, impacto médio. Os corretores do Amazon MSK Express agora oferecem suporte à API Apache Kafka DeleteRecords. O Amazon Managed Streaming for Apache Kafka (Amazon MSK) agora oferece suporte à API DeleteRecords em corretores Express. A API DeleteRecords permite que os aplicativos excluam registros antes de um deslocamento especificado em uma partição de tópico. Isso permite que os clientes reduzam os custos de armazenamento removendo dados que foram consumidos por aplicativos downstream. Por que importa: Afeta funções serverless e o barramento de eventos/filas. Sinais: Custo / preço, Performance / limites, API / automação.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/"
+    "uid": "aws-news-devops-20261210-03-51eba5034345233e",
+    "updateDate": "2026-12-10T01:21:10Z",
+    "titleText": "3. AWS Workload Credentials Provider agora oferece suporte a failover de região para AWS Secrets",
+    "mainText": "Notícia 3 de 5, impacto médio. AWS Workload Credentials Provider agora oferece suporte a failover de região para AWS Secrets Manager. O AWS Workload Credentials Provider agora oferece suporte ao failover regional, melhorando a disponibilidade para aplicações que usam o AWS Secrets Manager durante interrupções ou limitações regionais. Se a sua região primária ficar indisponível, o provedor recuperará automaticamente os segredos de uma região de failover configurada por você, para que seus aplicativos possam continuar a recuperar segredos durante uma interrupção regional. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/"
   },
   {
-    "uid": "aws-news-devops-20261208-04-e39d1fd2c183daa0",
-    "updateDate": "2026-12-08T22:14:10Z",
-    "titleText": "4. AWS Organizations introduz verificação única de senha para aceitar convites de contas",
-    "mainText": "Notícia 4 de 5, impacto médio. AWS Organizations introduz verificação única de senha para aceitar convites de contas. O AWS Organizations agora oferece suporte à verificação de senha única (OTP) para aceitar convites de contas. Com a verificação OTP, uma conta ingressa em uma organização somente depois que alguém com acesso ao endereço de e-mail principal da conta aprovar o convite. Isso ajuda a proteger suas contas contra transferências não autorizadas entre organizações. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Ferramental de operação do dia a dia.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/"
+    "uid": "aws-news-devops-20261210-04-42cd70203eadfde6",
+    "updateDate": "2026-12-10T01:20:10Z",
+    "titleText": "4. Amazon Redshift simplifica a configuração de permissões federadas em vários armazéns",
+    "mainText": "Notícia 4 de 5, impacto médio. Amazon Redshift simplifica a configuração de permissões federadas em vários armazéns. O Amazon Redshift agora simplifica a configuração de permissões federadas e oferece suporte à propagação de identidade confiável (TIP) em armazéns. Com essa configuração simplificada, você registra um warehouse para usar permissões federadas e define permissões de dados uma vez, e o Amazon Redshift as aplica automaticamente para identidades TIP em todos os armazéns da sua conta. As permissões federadas agora também oferecem suporte à nova experiência de configuração expressa sem servidor do Amazon Redshift, que permite começar a executar SQL em seus dados em segundos. Por que importa: Afeta camada de dados/persistência das aplicações. Ferramental de operação do dia a dia. Sinais: Custo / preço.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse"
   },
   {
-    "uid": "aws-news-devops-20261208-05-3117ebd322b5386d",
-    "updateDate": "2026-12-08T22:13:10Z",
-    "titleText": "5. Amazon Aurora agora oferece suporte ao PostgreSQL 19.0 no ambiente de visualização de banco de",
-    "mainText": "Notícia 5 de 5, impacto médio. Amazon Aurora agora oferece suporte ao Postgre S Q L 19.0 no ambiente de visualização de banco de dados do Amazon RDS. A partir de hoje, o Amazon Aurora Postgre S Q L-Compatible Edition 19.0 está disponível no Amazon RDS Database Preview Environment, permitindo avaliar o Postgre S Q L 19.0 no Amazon Aurora Postgre S Q L-Compatible Edition. Esta visualização oferece suporte à extensão pg_textsearch de código aberto e grupos de dados. Por que importa: Afeta camada de dados/persistência das aplicações. Mexe com postura de segurança/permissões - revise antes de propagar.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/"
+    "uid": "aws-news-devops-20261210-05-9e848a0abb37d1da",
+    "updateDate": "2026-12-10T01:19:10Z",
+    "titleText": "5. O Amazon RDS for SQL Server oferece suporte à atualização de versão principal BYOM e à",
+    "mainText": "Notícia 5 de 5, impacto médio. O Amazon RDS for SQL Server oferece suporte à atualização de versão principal BYOM e à restauração de snapshots da Developer Edition. O Amazon Relational Database Service (Amazon RDS) para SQL Server agora oferece suporte a atualizações de versão principais para instâncias Bring Your Own Media (BYOM). Agora você também pode restaurar snapshots de instâncias com licença incluída para a Developer Edition e de instâncias da Developer Edition para BYOM. Com o BYOM, você pode trazer suas próprias licenças do SQL Server por meio dos benefícios da mobilidade de licenças e ainda obter a experiência totalmente gerenciada do Amazon RDS. Por que importa: Afeta camada de dados/persistência das aplicações.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/"
   }
 ]
