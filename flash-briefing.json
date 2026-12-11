@@ -1,37 +1,37 @@
 [
   {
-    "uid": "aws-news-devops-20261210-01-caa53195a00ca159",
-    "updateDate": "2026-12-10T01:23:10Z",
-    "titleText": "1. Amazon EKS Cluster Insights agora fornece status de nó de trabalho de rotação de CA",
-    "mainText": "Notícia 1 de 5, impacto alto. Amazon EKS Cluster Insights agora fornece status de nó de trabalho de rotação de CA. O Amazon Elastic Kubernetes Service (Amazon EKS) agora inclui um insight de cluster que mostra se os nós do trabalhador estão prontos para uma rotação de autoridade de certificação (CA). O Cluster Insights verifica automaticamente os clusters do Amazon EKS em busca de problemas que possam afetar operações e atualizações. O novo insight ajuda as equipes da plataforma a manter os nós de trabalho conectados durante uma rotação de CA do cluster. Por que importa: Mexe direto com seus clusters Kubernetes/EKS. Impacta o plano de execução de containers (ECS/ECR/Fárgate). Sinais: Custo / preço.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/"
+    "uid": "aws-news-devops-20261211-01-03975967f9d6f735",
+    "updateDate": "2026-12-11T04:17:21Z",
+    "titleText": "1. O Amazon OpenSearch Service oferece suporte à ingestão inteligente de dados estruturados do",
+    "mainText": "Notícia 1 de 5, impacto alto. O Amazon Open Search Service oferece suporte à ingestão inteligente de dados estruturados do Amazon S3. Os domínios gerenciados do Amazon Open Search Service agora oferecem suporte à ingestão inteligente de dados estruturados no Amazon S3. A ingestão inteligente é um recurso nativo que torna os dados pesquisáveis no seu domínio sem criar ou executar um pipeline de ingestão. No AWS Management Console, escolha seu domínio, aponte para seu bucket S3 e inicie a ingestão com um clique ou inicie-a com uma única chamada de API. Por que importa: Afeta seus domínios/coleções do Open Search (busca, ingestão e logs). Impacta armazenamento, backup e retenção.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3"
   },
   {
-    "uid": "aws-news-devops-20261210-02-e3c31d04fd54f076",
-    "updateDate": "2026-12-10T01:22:10Z",
-    "titleText": "2. AWS Direct Connect anuncia comunidades BGP de sinalização de manutenção",
-    "mainText": "Notícia 2 de 5, impacto alto. AWS Direct Connect anuncia comunidades BGP de sinalização de manutenção. O AWS Direct Connect agora sinaliza eventos de manutenção planejados usando comunidades BGP, oferecendo aos clientes um gatilho explícito para fazer failover do tráfego antes que as rotas sejam retiradas. Anteriormente, o Direct Connect acrescentava o caminho AS antes da manutenção, mas isso nem sempre era suficiente para deslocar o tráfego, especialmente quando os clientes usavam o caminho AS como prefixo em comprimentos variados em suas próprias redes. Por que importa: Pede ação sua: fim de suporte / deprecação. Impacta topologia de rede e exposição de serviços.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/"
+    "uid": "aws-news-devops-20261211-02-00f96dc67c519511",
+    "updateDate": "2026-12-11T04:16:21Z",
+    "titleText": "2. As origens da VPC do Amazon CloudFront agora oferecem suporte a NLBs com listeners TLS",
+    "mainText": "Notícia 2 de 5, impacto alto. As origens da VPC do Amazon Cloud Front agora oferecem suporte a NLBs com listeners TLS. O Amazon Cloud Front agora oferece suporte a Network Load Balancers (NLBs) com listeners TLS como origens do Amazon Virtual Private Cloud (Amazon VPC). Você pode manter NLBs com terminação TLS em sub-redes privadas e conectá-los ao Cloud Front sem expô-los à Internet. Isso estende as origens da VPC para aplicativos que encerram o TLS na camada 4, para que seu NLB lide com o gerenciamento e a descriptografia de certificados em vez de seus destinos de back-end. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Impacta topologia de rede e exposição de serviços. Sinais: Custo / preço.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/"
   },
   {
-    "uid": "aws-news-devops-20261210-03-51eba5034345233e",
-    "updateDate": "2026-12-10T01:21:10Z",
-    "titleText": "3. AWS Workload Credentials Provider agora oferece suporte a failover de região para AWS Secrets",
-    "mainText": "Notícia 3 de 5, impacto médio. AWS Workload Credentials Provider agora oferece suporte a failover de região para AWS Secrets Manager. O AWS Workload Credentials Provider agora oferece suporte ao failover regional, melhorando a disponibilidade para aplicações que usam o AWS Secrets Manager durante interrupções ou limitações regionais. Se a sua região primária ficar indisponível, o provedor recuperará automaticamente os segredos de uma região de failover configurada por você, para que seus aplicativos possam continuar a recuperar segredos durante uma interrupção regional. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/"
+    "uid": "aws-news-devops-20261211-03-dd38dbe3075aa21a",
+    "updateDate": "2026-12-11T04:15:21Z",
+    "titleText": "3. Os endpoints do Route 53 Resolver já estão disponíveis no Second Generation Outpost",
+    "mainText": "Notícia 3 de 5, impacto médio. Os endpoints do Route 53 Resolver já estão disponíveis no Second Generation Outpost. Os endpoints do Amazon Route 53 Resolver agora estão disponíveis em racks AWS Outposts de segunda geração com vários racks. Habilitar a resolução de DNS gerenciada entre seu Outpost e sua rede local e executá-la localmente no Outpost. Você pode criar endpoints do Resolver IPv4 de entrada e saída em Outposts de segunda geração com vários racks. Por que importa: Impacta topologia de rede e exposição de serviços. Afeta a camada de compute e capacidade dos nós.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/"
   },
   {
-    "uid": "aws-news-devops-20261210-04-42cd70203eadfde6",
-    "updateDate": "2026-12-10T01:20:10Z",
-    "titleText": "4. Amazon Redshift simplifica a configuração de permissões federadas em vários armazéns",
-    "mainText": "Notícia 4 de 5, impacto médio. Amazon Redshift simplifica a configuração de permissões federadas em vários armazéns. O Amazon Redshift agora simplifica a configuração de permissões federadas e oferece suporte à propagação de identidade confiável (TIP) em armazéns. Com essa configuração simplificada, você registra um warehouse para usar permissões federadas e define permissões de dados uma vez, e o Amazon Redshift as aplica automaticamente para identidades TIP em todos os armazéns da sua conta. As permissões federadas agora também oferecem suporte à nova experiência de configuração expressa sem servidor do Amazon Redshift, que permite começar a executar SQL em seus dados em segundos. Por que importa: Afeta camada de dados/persistência das aplicações. Ferramental de operação do dia a dia. Sinais: Custo / preço.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse"
+    "uid": "aws-news-devops-20261211-04-682714492c35c36e",
+    "updateDate": "2026-12-11T04:14:21Z",
+    "titleText": "4. Amazon Aurora DSQL agora oferece suporte à recuperação pontual",
+    "mainText": "Notícia 4 de 5, impacto médio. Amazon Aurora DSQL agora oferece suporte à recuperação pontual. O Amazon Aurora DSQL é um banco de dados SQL distribuído e sem servidor criado para os mais altos níveis de disponibilidade e escala praticamente ilimitada. Com a recuperação pontual (PITR), agora você pode restaurar seu cluster Aurora DSQL para qualquer nanossegundo dentro de uma janela de retenção configurável de até 35 dias. PITR fornece backups contínuos com granularidade inferior a um segundo. Por que importa: Afeta camada de dados/persistência das aplicações. Ferramental de operação do dia a dia.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/"
   },
   {
-    "uid": "aws-news-devops-20261210-05-9e848a0abb37d1da",
-    "updateDate": "2026-12-10T01:19:10Z",
-    "titleText": "5. O Amazon RDS for SQL Server oferece suporte à atualização de versão principal BYOM e à",
-    "mainText": "Notícia 5 de 5, impacto médio. O Amazon RDS for SQL Server oferece suporte à atualização de versão principal BYOM e à restauração de snapshots da Developer Edition. O Amazon Relational Database Service (Amazon RDS) para SQL Server agora oferece suporte a atualizações de versão principais para instâncias Bring Your Own Media (BYOM). Agora você também pode restaurar snapshots de instâncias com licença incluída para a Developer Edition e de instâncias da Developer Edition para BYOM. Com o BYOM, você pode trazer suas próprias licenças do SQL Server por meio dos benefícios da mobilidade de licenças e ainda obter a experiência totalmente gerenciada do Amazon RDS. Por que importa: Afeta camada de dados/persistência das aplicações.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/"
+    "uid": "aws-news-devops-20261211-05-b274c6872abf7f35",
+    "updateDate": "2026-12-11T04:13:21Z",
+    "titleText": "5. Amazon Neptune anuncia NeptuneMemory, memória persistente de código aberto para agentes de IA",
+    "mainText": "Notícia 5 de 5, impacto médio. Amazon Neptune anuncia NeptuneMemory, memória persistente de código aberto para agentes de IA. Hoje estamos anunciando o lançamento do NeptuneMemory, um sistema de memória de código aberto baseado em gráficos que fornece aos agentes de IA memória de longo prazo em sessões, equipes e projetos. A maioria dos agentes inicia cada sessão do nada. Eles repetem erros, perdem as razões por trás das decisões e não conseguem compartilhar o que aprenderam. Por que importa: Afeta camada de dados/persistência das aplicações. Relevância indireta: produtividade/IA, não infraestrutura.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/"
   }
 ]
