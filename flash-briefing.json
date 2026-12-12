@@ -1,37 +1,37 @@
 [
   {
-    "uid": "aws-news-devops-20261211-01-03975967f9d6f735",
-    "updateDate": "2026-12-11T04:17:21Z",
-    "titleText": "1. O Amazon OpenSearch Service oferece suporte à ingestão inteligente de dados estruturados do",
-    "mainText": "Notícia 1 de 5, impacto alto. O Amazon Open Search Service oferece suporte à ingestão inteligente de dados estruturados do Amazon S3. Os domínios gerenciados do Amazon Open Search Service agora oferecem suporte à ingestão inteligente de dados estruturados no Amazon S3. A ingestão inteligente é um recurso nativo que torna os dados pesquisáveis no seu domínio sem criar ou executar um pipeline de ingestão. No AWS Management Console, escolha seu domínio, aponte para seu bucket S3 e inicie a ingestão com um clique ou inicie-a com uma única chamada de API. Por que importa: Afeta seus domínios/coleções do Open Search (busca, ingestão e logs). Impacta armazenamento, backup e retenção.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3"
+    "uid": "aws-news-devops-20261212-01-adb02e18fb97038d",
+    "updateDate": "2026-12-12T04:02:35Z",
+    "titleText": "1. Amazon Aurora DSQL agora oferece suporte ao AWS CloudFormation para fluxos de CDC",
+    "mainText": "Notícia 1 de 5, impacto alto. Amazon Aurora DSQL agora oferece suporte ao AWS Cloud Formation para fluxos de CDC. O Amazon Aurora DSQL agora oferece suporte ao AWS Cloud Formation para fluxos de captura de dados alterados (CDC). Com o novo recurso AWS::DSQL::Stream, você pode gerenciar streams CDC como código, na mesma pilha que seu cluster e seu destino Kinesis. Um stream CDC entrega alterações confirmadas em um stream de dados do Kinesis em sua conta, como um registro JSON para cada linha com uma alteração líquida. Por que importa: Afeta provisionamento e pipelines de deploy. Afeta camada de dados/persistência das aplicações. Sinais: API / automação.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/"
   },
   {
-    "uid": "aws-news-devops-20261211-02-00f96dc67c519511",
-    "updateDate": "2026-12-11T04:16:21Z",
-    "titleText": "2. As origens da VPC do Amazon CloudFront agora oferecem suporte a NLBs com listeners TLS",
-    "mainText": "Notícia 2 de 5, impacto alto. As origens da VPC do Amazon Cloud Front agora oferecem suporte a NLBs com listeners TLS. O Amazon Cloud Front agora oferece suporte a Network Load Balancers (NLBs) com listeners TLS como origens do Amazon Virtual Private Cloud (Amazon VPC). Você pode manter NLBs com terminação TLS em sub-redes privadas e conectá-los ao Cloud Front sem expô-los à Internet. Isso estende as origens da VPC para aplicativos que encerram o TLS na camada 4, para que seu NLB lide com o gerenciamento e a descriptografia de certificados em vez de seus destinos de back-end. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Impacta topologia de rede e exposição de serviços. Sinais: Custo / preço.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/"
+    "uid": "aws-news-devops-20261212-02-bb69f164e6ce7ef2",
+    "updateDate": "2026-12-12T04:01:35Z",
+    "titleText": "2. AWS Network Load Balancer agora oferece suporte à criptografia de ID de conexão QUIC",
+    "mainText": "Notícia 2 de 5, impacto alto. AWS Network Load Balancer agora oferece suporte à criptografia de ID de conexão QUIC. O AWS Network Load Balancer (NLB) agora oferece suporte à criptografia de ID de conexão QUIC (CID), que protege a privacidade da sessão criptografando as informações de roteamento transportadas nos IDs de conexão QUIC. Esse recurso se baseia no suporte de passagem QUIC do NLB e evita que observadores externos rastreiem conexões ou mapeiem sua infraestrutura de back-end. Quando você habilita a criptografia CID, o NLB gera chaves de criptografia e as armazena em um segredo gerenciado por ELB no AWS Secrets Manager. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Impacta topologia de rede e exposição de serviços.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/"
   },
   {
-    "uid": "aws-news-devops-20261211-03-dd38dbe3075aa21a",
-    "updateDate": "2026-12-11T04:15:21Z",
-    "titleText": "3. Os endpoints do Route 53 Resolver já estão disponíveis no Second Generation Outpost",
-    "mainText": "Notícia 3 de 5, impacto médio. Os endpoints do Route 53 Resolver já estão disponíveis no Second Generation Outpost. Os endpoints do Amazon Route 53 Resolver agora estão disponíveis em racks AWS Outposts de segunda geração com vários racks. Habilitar a resolução de DNS gerenciada entre seu Outpost e sua rede local e executá-la localmente no Outpost. Você pode criar endpoints do Resolver IPv4 de entrada e saída em Outposts de segunda geração com vários racks. Por que importa: Impacta topologia de rede e exposição de serviços. Afeta a camada de compute e capacidade dos nós.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/"
+    "uid": "aws-news-devops-20261212-03-e257ce15c8a6dce0",
+    "updateDate": "2026-12-12T04:00:35Z",
+    "titleText": "3. AWS IAM estende o analisador de acesso não utilizado gratuito para todas as contas que",
+    "mainText": "Notícia 3 de 5, impacto médio. AWS IAM estende o analisador de acesso não utilizado gratuito para todas as contas que desabilitam o gerenciador de funções. A partir de hoje, o AWS Identity and Access Management (IAM) fornece a todas as contas que desativam o gerenciador de funções um analisador de acesso não utilizado gratuito no IAM Access Analyzer por 120 dias, uma vez por conta. Anteriormente, o período sem custo era de 90 dias, e apenas as contas criadas usando a nova experiência da AWS, onde o gerenciador de funções está habilitado por padrão, recebiam o analisador sem custo. O analisador relata permissões não utilizadas sem alterar nenhuma função ou permissão, para que você possa reduzir o escopo de suas funções até o privilégio mínimo. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/"
   },
   {
-    "uid": "aws-news-devops-20261211-04-682714492c35c36e",
-    "updateDate": "2026-12-11T04:14:21Z",
-    "titleText": "4. Amazon Aurora DSQL agora oferece suporte à recuperação pontual",
-    "mainText": "Notícia 4 de 5, impacto médio. Amazon Aurora DSQL agora oferece suporte à recuperação pontual. O Amazon Aurora DSQL é um banco de dados SQL distribuído e sem servidor criado para os mais altos níveis de disponibilidade e escala praticamente ilimitada. Com a recuperação pontual (PITR), agora você pode restaurar seu cluster Aurora DSQL para qualquer nanossegundo dentro de uma janela de retenção configurável de até 35 dias. PITR fornece backups contínuos com granularidade inferior a um segundo. Por que importa: Afeta camada de dados/persistência das aplicações. Ferramental de operação do dia a dia.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/"
+    "uid": "aws-news-devops-20261212-04-190bc4d7b9482760",
+    "updateDate": "2026-12-12T03:59:35Z",
+    "titleText": "4. AWS Sign-In agora oferece suporte a endpoints VPC de interface em regiões AWS GovCloud (EUA)",
+    "mainText": "Notícia 4 de 5, impacto médio. AWS Sign-In agora oferece suporte a endpoints VPC de interface em regiões AWS GovCloud (EUA). O AWS Sign-In agora oferece suporte a endpoints VPC de interface nas regiões AWS GovCloud (Leste dos EUA) e AWS GovCloud (Oeste dos EUA). Você pode acessar endpoints do AWS Sign-In pela Amazon VPC ou pela rede local conectada sem enviar tráfego de login pela Internet pública. Você pode usar políticas de VPC endpoint para controlar o acesso por meio dos VPC endpoints da interface AWS Sign-In. Por que importa: Impacta topologia de rede e exposição de serviços.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/"
   },
   {
-    "uid": "aws-news-devops-20261211-05-b274c6872abf7f35",
-    "updateDate": "2026-12-11T04:13:21Z",
-    "titleText": "5. Amazon Neptune anuncia NeptuneMemory, memória persistente de código aberto para agentes de IA",
-    "mainText": "Notícia 5 de 5, impacto médio. Amazon Neptune anuncia NeptuneMemory, memória persistente de código aberto para agentes de IA. Hoje estamos anunciando o lançamento do NeptuneMemory, um sistema de memória de código aberto baseado em gráficos que fornece aos agentes de IA memória de longo prazo em sessões, equipes e projetos. A maioria dos agentes inicia cada sessão do nada. Eles repetem erros, perdem as razões por trás das decisões e não conseguem compartilhar o que aprenderam. Por que importa: Afeta camada de dados/persistência das aplicações. Relevância indireta: produtividade/IA, não infraestrutura.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/"
+    "uid": "aws-news-devops-20261212-05-724ff2d41d590af2",
+    "updateDate": "2026-12-12T03:58:35Z",
+    "titleText": "5. Amazon S3 Vectors agora oferece suporte ao registro de acesso ao servidor",
+    "mainText": "Notícia 5 de 5, impacto médio. Amazon S3 Vectors agora oferece suporte ao registro de acesso ao servidor. O Amazon S3 Vectors agora oferece suporte ao registro de acesso ao servidor, fornecendo registros detalhados das solicitações feitas aos seus buckets de vetores. Você pode rastrear solicitações para seus índices e buckets de vetores, incluindo consultas e gravações de vetores, para dar suporte a auditorias de segurança, análise de acesso e atribuição de custos. A entrega de log está disponível sem custo adicional e você paga apenas pelo armazenamento dos arquivos de log. Por que importa: Impacta armazenamento, backup e retenção. Afeta camada de dados/persistência das aplicações. Sinais: Custo / preço.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/"
   }
 ]
