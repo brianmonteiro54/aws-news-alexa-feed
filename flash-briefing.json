@@ -1,37 +1,23 @@
 [
   {
-    "uid": "aws-news-devops-20261212-01-adb02e18fb97038d",
-    "updateDate": "2026-12-12T04:02:35Z",
+    "uid": "aws-news-devops-20261213-01-adb02e18fb97038d",
+    "updateDate": "2026-12-13T02:40:28Z",
     "titleText": "1. Amazon Aurora DSQL agora oferece suporte ao AWS CloudFormation para fluxos de CDC",
-    "mainText": "Notícia 1 de 5, impacto alto. Amazon Aurora DSQL agora oferece suporte ao AWS Cloud Formation para fluxos de CDC. O Amazon Aurora DSQL agora oferece suporte ao AWS Cloud Formation para fluxos de captura de dados alterados (CDC). Com o novo recurso AWS::DSQL::Stream, você pode gerenciar streams CDC como código, na mesma pilha que seu cluster e seu destino Kinesis. Um stream CDC entrega alterações confirmadas em um stream de dados do Kinesis em sua conta, como um registro JSON para cada linha com uma alteração líquida. Por que importa: Afeta provisionamento e pipelines de deploy. Afeta camada de dados/persistência das aplicações. Sinais: API / automação.",
+    "mainText": "Notícia 1 de 3, impacto alto. Amazon Aurora DSQL agora oferece suporte ao AWS Cloud Formation para fluxos de CDC. O Amazon Aurora DSQL agora oferece suporte ao AWS Cloud Formation para fluxos de captura de dados alterados (CDC). Com o novo recurso AWS::DSQL::Stream, você pode gerenciar streams CDC como código, na mesma pilha que seu cluster e seu destino Kinesis. Um stream CDC entrega alterações confirmadas em um stream de dados do Kinesis em sua conta, como um registro JSON para cada linha com uma alteração líquida. Por que importa: Afeta provisionamento e pipelines de deploy. Afeta camada de dados/persistência das aplicações. Sinais: API / automação.",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/"
   },
   {
-    "uid": "aws-news-devops-20261212-02-bb69f164e6ce7ef2",
-    "updateDate": "2026-12-12T04:01:35Z",
-    "titleText": "2. AWS Network Load Balancer agora oferece suporte à criptografia de ID de conexão QUIC",
-    "mainText": "Notícia 2 de 5, impacto alto. AWS Network Load Balancer agora oferece suporte à criptografia de ID de conexão QUIC. O AWS Network Load Balancer (NLB) agora oferece suporte à criptografia de ID de conexão QUIC (CID), que protege a privacidade da sessão criptografando as informações de roteamento transportadas nos IDs de conexão QUIC. Esse recurso se baseia no suporte de passagem QUIC do NLB e evita que observadores externos rastreiem conexões ou mapeiem sua infraestrutura de back-end. Quando você habilita a criptografia CID, o NLB gera chaves de criptografia e as armazena em um segredo gerenciado por ELB no AWS Secrets Manager. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Impacta topologia de rede e exposição de serviços.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/"
+    "uid": "aws-news-devops-20261213-02-4e77d1677110e1a6",
+    "updateDate": "2026-12-13T02:39:28Z",
+    "titleText": "2. Amazon RDS for SQL Server e Oracle agora oferecem suporte a backups automatizados entre regiões",
+    "mainText": "Notícia 2 de 3, impacto médio. Amazon RDS for SQL Server e Oracle agora oferecem suporte a backups automatizados entre regiões em volumes de armazenamento adicionais. O Amazon RDS for SQL Server e o Amazon RDS for Oracle agora oferecem suporte a backups automatizados entre regiões para instâncias de banco de dados que usam volumes de armazenamento adicionais. Os backups automatizados entre regiões fornecem um mecanismo adicional para recuperação de desastres em bancos de dados do Amazon RDS. Volumes de armazenamento adicionais permitem adicionar até três volumes adicionais para aumentar sua capacidade de armazenamento em até 256 TiB. Por que importa: Afeta camada de dados/persistência das aplicações.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/"
   },
   {
-    "uid": "aws-news-devops-20261212-03-e257ce15c8a6dce0",
-    "updateDate": "2026-12-12T04:00:35Z",
-    "titleText": "3. AWS IAM estende o analisador de acesso não utilizado gratuito para todas as contas que",
-    "mainText": "Notícia 3 de 5, impacto médio. AWS IAM estende o analisador de acesso não utilizado gratuito para todas as contas que desabilitam o gerenciador de funções. A partir de hoje, o AWS Identity and Access Management (IAM) fornece a todas as contas que desativam o gerenciador de funções um analisador de acesso não utilizado gratuito no IAM Access Analyzer por 120 dias, uma vez por conta. Anteriormente, o período sem custo era de 90 dias, e apenas as contas criadas usando a nova experiência da AWS, onde o gerenciador de funções está habilitado por padrão, recebiam o analisador sem custo. O analisador relata permissões não utilizadas sem alterar nenhuma função ou permissão, para que você possa reduzir o escopo de suas funções até o privilégio mínimo. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/"
-  },
-  {
-    "uid": "aws-news-devops-20261212-04-190bc4d7b9482760",
-    "updateDate": "2026-12-12T03:59:35Z",
-    "titleText": "4. AWS Sign-In agora oferece suporte a endpoints VPC de interface em regiões AWS GovCloud (EUA)",
-    "mainText": "Notícia 4 de 5, impacto médio. AWS Sign-In agora oferece suporte a endpoints VPC de interface em regiões AWS GovCloud (EUA). O AWS Sign-In agora oferece suporte a endpoints VPC de interface nas regiões AWS GovCloud (Leste dos EUA) e AWS GovCloud (Oeste dos EUA). Você pode acessar endpoints do AWS Sign-In pela Amazon VPC ou pela rede local conectada sem enviar tráfego de login pela Internet pública. Você pode usar políticas de VPC endpoint para controlar o acesso por meio dos VPC endpoints da interface AWS Sign-In. Por que importa: Impacta topologia de rede e exposição de serviços.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/"
-  },
-  {
-    "uid": "aws-news-devops-20261212-05-724ff2d41d590af2",
-    "updateDate": "2026-12-12T03:58:35Z",
-    "titleText": "5. Amazon S3 Vectors agora oferece suporte ao registro de acesso ao servidor",
-    "mainText": "Notícia 5 de 5, impacto médio. Amazon S3 Vectors agora oferece suporte ao registro de acesso ao servidor. O Amazon S3 Vectors agora oferece suporte ao registro de acesso ao servidor, fornecendo registros detalhados das solicitações feitas aos seus buckets de vetores. Você pode rastrear solicitações para seus índices e buckets de vetores, incluindo consultas e gravações de vetores, para dar suporte a auditorias de segurança, análise de acesso e atribuição de custos. A entrega de log está disponível sem custo adicional e você paga apenas pelo armazenamento dos arquivos de log. Por que importa: Impacta armazenamento, backup e retenção. Afeta camada de dados/persistência das aplicações. Sinais: Custo / preço.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/"
+    "uid": "aws-news-devops-20261213-03-dad46e7e94ee0f60",
+    "updateDate": "2026-12-13T02:38:28Z",
+    "titleText": "3. OpenAI GPT-6.3 Astra está geralmente disponível no Amazon Bedrock",
+    "mainText": "Notícia 3 de 3, impacto baixo. OpenAI GPT-6.3 Astra está geralmente disponível no Amazon Bédrock. Hoje, a AWS anuncia a disponibilidade geral do OpenAI GPT-6.3 Astra, o novo modelo principal para codificação complexa, design visual e trabalho profissional, no Amazon Bédrock. O sucessor do GPT-6.2 Astra, é mais inteligente, mais rápido e projetado para transportar contexto entre revisões, colaborar com menos direção e concluir trabalhos profissionais mais desafiadores em fluxos de trabalho de codificação, design visual, engenharia, finanças, jurídico, fiscal e análise de dados. Por que importa: Relevância indireta: produtividade/IA, não infraestrutura. Sinais: Disponibilidade geral (GA), Custo / preço, Performance / limites.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
   }
 ]
