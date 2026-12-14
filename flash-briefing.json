@@ -1,21 +1,21 @@
 [
   {
-    "uid": "aws-news-devops-20261213-01-adb02e18fb97038d",
-    "updateDate": "2026-12-13T02:40:28Z",
+    "uid": "aws-news-devops-20261214-01-adb02e18fb97038d",
+    "updateDate": "2026-12-14T02:24:15Z",
     "titleText": "1. Amazon Aurora DSQL agora oferece suporte ao AWS CloudFormation para fluxos de CDC",
     "mainText": "Notícia 1 de 3, impacto alto. Amazon Aurora DSQL agora oferece suporte ao AWS Cloud Formation para fluxos de CDC. O Amazon Aurora DSQL agora oferece suporte ao AWS Cloud Formation para fluxos de captura de dados alterados (CDC). Com o novo recurso AWS::DSQL::Stream, você pode gerenciar streams CDC como código, na mesma pilha que seu cluster e seu destino Kinesis. Um stream CDC entrega alterações confirmadas em um stream de dados do Kinesis em sua conta, como um registro JSON para cada linha com uma alteração líquida. Por que importa: Afeta provisionamento e pipelines de deploy. Afeta camada de dados/persistência das aplicações. Sinais: API / automação.",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/"
   },
   {
-    "uid": "aws-news-devops-20261213-02-4e77d1677110e1a6",
-    "updateDate": "2026-12-13T02:39:28Z",
+    "uid": "aws-news-devops-20261214-02-4e77d1677110e1a6",
+    "updateDate": "2026-12-14T02:23:15Z",
     "titleText": "2. Amazon RDS for SQL Server e Oracle agora oferecem suporte a backups automatizados entre regiões",
     "mainText": "Notícia 2 de 3, impacto médio. Amazon RDS for SQL Server e Oracle agora oferecem suporte a backups automatizados entre regiões em volumes de armazenamento adicionais. O Amazon RDS for SQL Server e o Amazon RDS for Oracle agora oferecem suporte a backups automatizados entre regiões para instâncias de banco de dados que usam volumes de armazenamento adicionais. Os backups automatizados entre regiões fornecem um mecanismo adicional para recuperação de desastres em bancos de dados do Amazon RDS. Volumes de armazenamento adicionais permitem adicionar até três volumes adicionais para aumentar sua capacidade de armazenamento em até 256 TiB. Por que importa: Afeta camada de dados/persistência das aplicações.",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/"
   },
   {
-    "uid": "aws-news-devops-20261213-03-dad46e7e94ee0f60",
-    "updateDate": "2026-12-13T02:38:28Z",
+    "uid": "aws-news-devops-20261214-03-dad46e7e94ee0f60",
+    "updateDate": "2026-12-14T02:22:15Z",
     "titleText": "3. OpenAI GPT-6.3 Astra está geralmente disponível no Amazon Bedrock",
     "mainText": "Notícia 3 de 3, impacto baixo. OpenAI GPT-6.3 Astra está geralmente disponível no Amazon Bédrock. Hoje, a AWS anuncia a disponibilidade geral do OpenAI GPT-6.3 Astra, o novo modelo principal para codificação complexa, design visual e trabalho profissional, no Amazon Bédrock. O sucessor do GPT-6.2 Astra, é mais inteligente, mais rápido e projetado para transportar contexto entre revisões, colaborar com menos direção e concluir trabalhos profissionais mais desafiadores em fluxos de trabalho de codificação, design visual, engenharia, finanças, jurídico, fiscal e análise de dados. Por que importa: Relevância indireta: produtividade/IA, não infraestrutura. Sinais: Disponibilidade geral (GA), Custo / preço, Performance / limites.",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
