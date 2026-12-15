@@ -1,23 +1,37 @@
 [
   {
-    "uid": "aws-news-devops-20261214-01-adb02e18fb97038d",
-    "updateDate": "2026-12-14T02:24:15Z",
-    "titleText": "1. Amazon Aurora DSQL agora oferece suporte ao AWS CloudFormation para fluxos de CDC",
-    "mainText": "Notícia 1 de 3, impacto alto. Amazon Aurora DSQL agora oferece suporte ao AWS Cloud Formation para fluxos de CDC. O Amazon Aurora DSQL agora oferece suporte ao AWS Cloud Formation para fluxos de captura de dados alterados (CDC). Com o novo recurso AWS::DSQL::Stream, você pode gerenciar streams CDC como código, na mesma pilha que seu cluster e seu destino Kinesis. Um stream CDC entrega alterações confirmadas em um stream de dados do Kinesis em sua conta, como um registro JSON para cada linha com uma alteração líquida. Por que importa: Afeta provisionamento e pipelines de deploy. Afeta camada de dados/persistência das aplicações. Sinais: API / automação.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/"
+    "uid": "aws-news-devops-20261215-01-acf85d975249fd4a",
+    "updateDate": "2026-12-15T08:27:28Z",
+    "titleText": "1. AWS CodeBuild agora oferece suporte à computação Lambda MicroVM",
+    "mainText": "Notícia 1 de 5, impacto alto. AWS CodeBuild agora oferece suporte à computação Lambda MicroVM. O AWS CodeBuild é um serviço de integração contínua totalmente gerenciado que compila código-fonte, executa testes e produz pacotes de software prontos para implantação. Os clientes do AWS CodeBuild agora podem usar Lambda MicroVMs para criar e testar seus pacotes de software. As versões Lambda MicroVM oferecem aos clientes tempos de inicialização rápidos, suporte Docker e tempos limite de construção de até 8 horas. Por que importa: Afeta provisionamento e pipelines de deploy. Afeta funções serverless e o barramento de eventos/filas.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/"
   },
   {
-    "uid": "aws-news-devops-20261214-02-4e77d1677110e1a6",
-    "updateDate": "2026-12-14T02:23:15Z",
-    "titleText": "2. Amazon RDS for SQL Server e Oracle agora oferecem suporte a backups automatizados entre regiões",
-    "mainText": "Notícia 2 de 3, impacto médio. Amazon RDS for SQL Server e Oracle agora oferecem suporte a backups automatizados entre regiões em volumes de armazenamento adicionais. O Amazon RDS for SQL Server e o Amazon RDS for Oracle agora oferecem suporte a backups automatizados entre regiões para instâncias de banco de dados que usam volumes de armazenamento adicionais. Os backups automatizados entre regiões fornecem um mecanismo adicional para recuperação de desastres em bancos de dados do Amazon RDS. Volumes de armazenamento adicionais permitem adicionar até três volumes adicionais para aumentar sua capacidade de armazenamento em até 256 TiB. Por que importa: Afeta camada de dados/persistência das aplicações.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/"
+    "uid": "aws-news-devops-20261215-02-9a5d72c62cc7ec67",
+    "updateDate": "2026-12-15T08:26:28Z",
+    "titleText": "2. AWS Network Firewall agora detecta Agentic Offensive Frameworks",
+    "mainText": "Notícia 2 de 5, impacto alto. AWS Network Firewall agora detecta Agentic Offensive Frameworks. Os grupos de regras gerenciadas de defesa ativa contra ameaças do AWS Network Firewall agora incluem indicadores de comprometimento (IoCs) para vários Agentic Offensive Frameworks (AOFs), incluindo ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix e Xalgorix. Grupos de regras gerenciadas de defesa ativa contra ameaças fornecem proteção automatizada e orientada por inteligência contra atividades de ameaças dinâmicas e contínuas observadas em toda a infraestrutura da AWS. Por que importa: Impacta topologia de rede e exposição de serviços. Sinais: Segurança, Performance / limites.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks"
   },
   {
-    "uid": "aws-news-devops-20261214-03-dad46e7e94ee0f60",
-    "updateDate": "2026-12-14T02:22:15Z",
-    "titleText": "3. OpenAI GPT-6.3 Astra está geralmente disponível no Amazon Bedrock",
-    "mainText": "Notícia 3 de 3, impacto baixo. OpenAI GPT-6.3 Astra está geralmente disponível no Amazon Bédrock. Hoje, a AWS anuncia a disponibilidade geral do OpenAI GPT-6.3 Astra, o novo modelo principal para codificação complexa, design visual e trabalho profissional, no Amazon Bédrock. O sucessor do GPT-6.2 Astra, é mais inteligente, mais rápido e projetado para transportar contexto entre revisões, colaborar com menos direção e concluir trabalhos profissionais mais desafiadores em fluxos de trabalho de codificação, design visual, engenharia, finanças, jurídico, fiscal e análise de dados. Por que importa: Relevância indireta: produtividade/IA, não infraestrutura. Sinais: Disponibilidade geral (GA), Custo / preço, Performance / limites.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
+    "uid": "aws-news-devops-20261215-03-98cce0ff4480d2a3",
+    "updateDate": "2026-12-15T08:25:28Z",
+    "titleText": "3. AWS anuncia disponibilidade geral de roteamento baseado em políticas no AWS Transit Gateway",
+    "mainText": "Notícia 3 de 5, impacto médio. AWS anuncia disponibilidade geral de roteamento baseado em políticas no AWS Transit Gateway. O AWS Transit Gateway agora oferece suporte ao roteamento baseado em políticas (PBR), oferecendo aos administradores de rede controle granular sobre como o tráfego é encaminhado em sua rede AWS. Com o PBR, as decisões de encaminhamento podem ser baseadas em uma combinação de atributos de pacotes, incluindo endereços IP de origem e destino, portas e protocolo, em vez de apenas no endereço IP de destino. Anteriormente, os clientes que precisavam de direcionamento de tráfego ou isolamento de carga de trabalho tinham que criar arquiteturas multi-VPC com saltos de roteamento adicionais, aumentando a complexidade e a sobrecarga operacional. Por que importa: Impacta topologia de rede e exposição de serviços. Ferramental de operação do dia a dia. Sinais: Disponibilidade geral (GA).",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/"
+  },
+  {
+    "uid": "aws-news-devops-20261215-04-f4d2bf440a579c6c",
+    "updateDate": "2026-12-15T08:24:28Z",
+    "titleText": "4. Tabelas globais do Amazon DynamoDB com forte consistência multirregional agora oferecem suporte",
+    "mainText": "Notícia 4 de 5, impacto médio. Tabelas globais do Amazon Dynamo D B com forte consistência multirregional agora oferecem suporte à conversão de tabelas de região única com dados. O Amazon Dynamo D B agora oferece suporte à conversão de uma tabela existente de região única que contém dados em uma tabela global com consistência forte multirregional (MRSC). O Dynamo D B copia os dados existentes para as novas réplicas enquanto a tabela original continua servindo leituras e gravações, para que você possa adotar o MRSC para um aplicativo existente sem criar uma tabela de substituição, criar um pipeline de migração de dados ou mover o tráfego do aplicativo. Por que importa: Afeta camada de dados/persistência das aplicações. Ferramental de operação do dia a dia.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/"
+  },
+  {
+    "uid": "aws-news-devops-20261215-05-48bec94fff1d2b76",
+    "updateDate": "2026-12-15T08:23:28Z",
+    "titleText": "5. Amazon Cognito lança versão 10 do SDK de identidade para JavaScript",
+    "mainText": "Notícia 5 de 5, impacto baixo. Amazon Cognito lança versão 10 do SDK de identidade para JavaScript. O Amazon Cognito agora fornece a versão 10 do Amazon Cognito Identity SDK para JavaScript. Com ele, você pode adicionar inscrição, login e gerenciamento de sessão a aplicativos de navegador, servidor e borda com uma única biblioteca. O Amazon Cognito ajuda a implementar login seguro e controle de acesso para usuários, agentes de IA e microsserviços. Por que importa: Ferramental de operação do dia a dia.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/"
   }
 ]
