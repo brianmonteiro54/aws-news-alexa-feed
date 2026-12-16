@@ -1,37 +1,37 @@
 [
   {
-    "uid": "aws-news-devops-20261216-01-2be79cacc950d624",
-    "updateDate": "2026-12-16T04:58:59Z",
-    "titleText": "1. O Amazon FSx for Lustre melhora a observabilidade da exportação e importação automáticas com",
-    "mainText": "Notícia 1 de 5, impacto alto. O Amazon FSx for Lustre melhora a observabilidade da exportação e importação automáticas com novas métricas do Amazon Cloud Watch. O Amazon FSx for Lustre agora fornece quatro métricas adicionais do Amazon Cloud Watch para exportação e importação automáticas em associações de repositório de dados (DRAs). Com essas métricas, você ganha visibilidade sobre quantas exportações e importações foram concluídas com sucesso e quantas falharam. O Amazon FSx for Lustre fornece sistemas de arquivos totalmente gerenciados baseados no Lustre, o sistema de arquivos de código aberto e de alto desempenho mais popular do mundo. Por que importa: Toca na sua stack de observabilidade (métricas, logs e traces). Impacta armazenamento, backup e retenção. Sinais: Custo / preço.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/"
+    "uid": "aws-news-devops-20261216-01-d8a328baa998b6a3",
+    "updateDate": "2026-12-16T20:12:52Z",
+    "titleText": "1. AWS Security Hub agora inclui recursos básicos sem custo adicional",
+    "mainText": "Notícia 1 de 5, impacto médio. AWS Security Hub agora inclui recursos básicos sem custo adicional. O AWS Security Hub agora oferece um conjunto básico de recursos sem custo adicional. Você não precisa mais do plano Security Hub Essentials para usar o Security Hub. Permita que o Security Hub visualize, faça triagem e responda às descobertas dos serviços de segurança da AWS que você usa em um só lugar. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/"
   },
   {
-    "uid": "aws-news-devops-20261216-02-0c015b97611bcdf0",
-    "updateDate": "2026-12-16T04:57:59Z",
-    "titleText": "2. Amazon VPC Flow Logs adiciona suporte para NAT do AWS Transit Gateway, política de roteamento e",
-    "mainText": "Notícia 2 de 5, impacto alto. Amazon VPC Flow Logs adiciona suporte para NAT do AWS Transit Gateway, política de roteamento e contexto de firewall. O Amazon VPC Flow Logs agora facilita a operação e a solução de problemas de redes do AWS Transit Gateway. Para oferecer visibilidade aos recursos mais recentes do Transit Gateway: NAT 1:1, roteamento baseado em políticas e compartilhamento de contexto com firewalls, o VPC Flow Logs adiciona quatro novos campos. Dois mostram endereços traduzidos por NAT. Por que importa: Impacta topologia de rede e exposição de serviços. Toca na sua stack de observabilidade (métricas, logs e traces). Sinais: Performance / limites.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/"
+    "uid": "aws-news-devops-20261216-02-c36ed20675a30bdd",
+    "updateDate": "2026-12-16T20:11:52Z",
+    "titleText": "2. AWS IAM Identity Center agora oferece suporte a vários provedores de identidade externos",
+    "mainText": "Notícia 2 de 5, impacto médio. AWS IAM Identity Center agora oferece suporte a vários provedores de identidade externos. O AWS IAM Identity Center agora permite conectar até três provedores de identidade externos (IdPs) a uma única instância do IAM Identity Center. Você pode conectar IdPs SAML 2.0, como Okta, Microsoft Entra ID ou Ping Identity, e cada IdP provisiona seus próprios usuários e grupos. Seus usuários fazem login com as credenciais existentes para acessar contas e aplicativos atribuídos da AWS. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/"
   },
   {
-    "uid": "aws-news-devops-20261216-03-f74332909723430d",
-    "updateDate": "2026-12-16T04:56:59Z",
-    "titleText": "3. AWS Private CA agora oferece suporte a emissão síncrona e taxas de solicitação mais altas",
-    "mainText": "Notícia 3 de 5, impacto médio. AWS Private CA agora oferece suporte a emissão síncrona e taxas de solicitação mais altas. A AWS Private Certificate Authority (AWS Private CA) agora oferece suporte à emissão síncrona de certificados e taxas de solicitação mais altas para emissão de certificados. Aplicativos, cargas de trabalho e dispositivos podem obter certificados quando precisam deles, inclusive durante picos de demanda decorrentes de logins de funcionários, expansões de carga de trabalho e implementações de dispositivos. Com a emissão síncrona, IssueCertificate retorna o certificado emitido e sua cadeia de certificados na mesma resposta, para que você solicite e receba um certificado em uma chamada de API. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Sinais: Performance / limites.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/"
+    "uid": "aws-news-devops-20261216-03-371a1c0ca837cb1e",
+    "updateDate": "2026-12-16T20:10:52Z",
+    "titleText": "3. O cache do Amazon DynamoDB já está disponível na AWS European Sovereign Cloud",
+    "mainText": "Notícia 3 de 5, impacto médio. O cache do Amazon Dynamo D B já está disponível na AWS European Sovereign Cloud. O armazenamento em cache do Dynamo D B com Amazon ElastiCache Serverless for Val key já está disponível na região AWS European Sovereign Cloud (Alemanha). O cache do Dynamo D B é uma alternativa sem servidor ao Amazon Dynamo D B Accelerator (DAX) que oferece latência de leitura inferior a um milissegundo para dados do Dynamo D B acessados com frequência. Anteriormente, se você precisasse de leituras mais rápidas do que a latência de milissegundos de um dígito do Dynamo D B, era necessário provisionar e dimensionar nós DAX ou executar seu próprio cache e mantê-lo sincronizado com o Dynamo D B. Por que importa: Afeta camada de dados/persistência das aplicações. Mexe com postura de segurança/permissões - revise antes de propagar. Sinais: Custo / preço, Performance / limites.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/"
   },
   {
-    "uid": "aws-news-devops-20261216-04-9cf74fb850392791",
-    "updateDate": "2026-12-16T04:55:59Z",
-    "titleText": "4. O Amazon RDS já está disponível nas zonas locais da AWS em Istambul e Hanói",
-    "mainText": "Notícia 4 de 5, impacto médio. O Amazon RDS já está disponível nas zonas locais da AWS em Istambul e Hanói. O Amazon Relational Database Service (Amazon RDS) já está disponível nas zonas locais da AWS em Istambul e Hanói. O Amazon RDS em zonas locais da AWS ajuda você a executar bancos de dados gerenciados próximos aos usuários finais e atender aos requisitos de residência de dados, usando as mesmas APIs e ferramentas da AWS que as regiões da AWS. Instâncias, backups automatizados e snapshots permanecem na zona local. Por que importa: Afeta a camada de compute e capacidade dos nós. Afeta camada de dados/persistência das aplicações.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/"
+    "uid": "aws-news-devops-20261216-04-ff90cded343a06b0",
+    "updateDate": "2026-12-16T20:09:52Z",
+    "titleText": "4. Instâncias M8a do Amazon EC2 agora disponíveis na região Europa (Estocolmo)",
+    "mainText": "Notícia 4 de 5, impacto médio. Instâncias M8a do Amazon EC2 agora disponíveis na região Europa (Estocolmo). A partir de hoje, as instâncias M8a do Amazon EC2 de uso geral estão disponíveis na região AWS Europa (Estocolmo). As instâncias M8a são equipadas com processadores AMD EPYC de 5ª geração (anteriormente codinome Turin) com frequência máxima de 4,5 GHz, oferecem desempenho até 30% maior e preço-desempenho até 19% melhor em comparação com instâncias M7a. As instâncias M8a oferecem 45% mais largura de banda de memória em comparação com as instâncias M7a, tornando-as ideais até mesmo para cargas de trabalho sensíveis à latência. Por que importa: Afeta a camada de compute e capacidade dos nós. Ferramental de operação do dia a dia. Sinais: Performance / limites.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/"
   },
   {
-    "uid": "aws-news-devops-20261216-05-637739d861147f91",
-    "updateDate": "2026-12-16T04:54:59Z",
-    "titleText": "5. AWS Direct Connect anuncia novo local perto de Santiago, Chile",
-    "mainText": "Notícia 5 de 5, impacto médio. AWS Direct Connect anuncia novo local perto de Santiago, Chile. Hoje, a AWS anunciou um novo local do AWS Direct Connect no campus Scala Data Centers Huechuraba, perto de Santiago, Chile. Este é o segundo local Direct Connect no Chile. A partir desse local, você pode estabelecer acesso de rede privado e direto a todas as regiões públicas da AWS (exceto aquelas na China), regiões AWS GovCloud (EUA) e zonas locais da AWS. Por que importa: Impacta topologia de rede e exposição de serviços. Mexe com postura de segurança/permissões - revise antes de propagar.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/"
+    "uid": "aws-news-devops-20261216-05-9ec89473b4b8ed0f",
+    "updateDate": "2026-12-16T20:08:52Z",
+    "titleText": "5. Fluxos de trabalho privados do AWS HealthOmics agora oferecem suporte a pagamentos do",
+    "mainText": "Notícia 5 de 5, impacto baixo. Fluxos de trabalho privados do AWS HealthOmics agora oferecem suporte a pagamentos do solicitante para buckets do Amazon S3. O AWS HealthOmics agora oferece suporte à leitura de entradas de execução de buckets do Amazon S3 que usam uma configuração de pagamento do solicitante, eliminando a necessidade de copiar conjuntos de dados genômicos compartilhados em seus próprios buckets do S3 antes das execuções. O AWS HealthOmics é um serviço qualificado para HIPAA que ajuda clientes de saúde e ciências biológicas a acelerar avanços científicos com fluxos de trabalho de bioinformática totalmente gerenciados. Por que importa: Impacta armazenamento, backup e retenção.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/"
   }
 ]
