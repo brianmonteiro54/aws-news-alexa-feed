@@ -1,37 +1,37 @@
 [
   {
-    "uid": "aws-news-devops-20261217-01-2e294a05a37305b8",
-    "updateDate": "2026-12-17T17:09:35Z",
-    "titleText": "1. AWS Identity and Access Management lança delegação e acesso entre organizações",
-    "mainText": "Notícia 1 de 5, impacto médio. AWS Identity and Access Management lança delegação e acesso entre organizações. Parceiros da AWS, provedores de serviços gerenciados (MSPs) e equipes centrais de TI agora podem usar a delegação e acesso entre organizações (CODA), um novo recurso do AWS Identity and Access Management, para gerenciar com segurança várias contas da AWS de clientes em escala. Anteriormente, os provedores precisavam configurar manualmente as funções do IAM em cada conta. Com o CODA, eles solicitam acesso uma vez e os clientes aprovam o que compartilham e por quanto tempo. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Toca na sua stack de observabilidade (métricas, logs e traces).",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/"
+    "uid": "aws-news-devops-20261218-01-72e20b28dfa688d9",
+    "updateDate": "2026-12-18T16:40:29Z",
+    "titleText": "1. Amazon CloudWatch agora oferece suporte a itens de configuração do AWS Config",
+    "mainText": "Notícia 1 de 5, impacto alto. Amazon Cloud Watch agora oferece suporte a itens de configuração do AWS Config. O Amazon Cloud Watch agora oferece suporte à ingestão de itens de configuração (CIs) do AWS Config, para que você possa analisar alterações nas configurações de recursos da AWS junto com a telemetria operacional no Cloud Watch e no Amazon Cloud Watch Omni. O AWS Config registra um CI sempre que um recurso é alterado, fornecendo às equipes de segurança, conformidade e operações um histórico completo de como os recursos são configurados. Por que importa: Toca na sua stack de observabilidade (métricas, logs e traces). Mexe com postura de segurança/permissões - revise antes de propagar. Sinais: Segurança.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/"
   },
   {
-    "uid": "aws-news-devops-20261217-02-ff90cded343a06b0",
-    "updateDate": "2026-12-17T17:08:35Z",
-    "titleText": "2. Instâncias M8a do Amazon EC2 agora disponíveis na região Europa (Estocolmo)",
-    "mainText": "Notícia 2 de 5, impacto médio. Instâncias M8a do Amazon EC2 agora disponíveis na região Europa (Estocolmo). A partir de hoje, as instâncias M8a do Amazon EC2 de uso geral estão disponíveis na região AWS Europa (Estocolmo). As instâncias M8a são equipadas com processadores AMD EPYC de 5ª geração (anteriormente codinome Turin) com frequência máxima de 4,5 GHz, oferecem desempenho até 30% maior e preço-desempenho até 19% melhor em comparação com instâncias M7a. As instâncias M8a oferecem 45% mais largura de banda de memória em comparação com as instâncias M7a, tornando-as ideais até mesmo para cargas de trabalho sensíveis à latência. Por que importa: Afeta a camada de compute e capacidade dos nós. Ferramental de operação do dia a dia. Sinais: Performance / limites.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/"
+    "uid": "aws-news-devops-20261218-02-bc04c991c7d58dfc",
+    "updateDate": "2026-12-18T16:39:29Z",
+    "titleText": "2. Os logs de acesso ao servidor Amazon S3 agora oferecem suporte à seleção de campos por meio do",
+    "mainText": "Notícia 2 de 5, impacto alto. Os logs de acesso ao servidor Amazon S3 agora oferecem suporte à seleção de campos por meio do Amazon Cloud Watch. Os logs de acesso ao servidor Amazon S3 entregues por meio do Amazon Cloud Watch Logs permitem escolher quais campos de registro incluir. Deixe de fora os campos que você não precisa para reduzir o tamanho dos seus logs e o custo de armazená-los e ingeri-los. Mantenha apenas os detalhes importantes para segurança, auditoria ou análise de custos. Por que importa: Toca na sua stack de observabilidade (métricas, logs e traces). Impacta armazenamento, backup e retenção.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch"
   },
   {
-    "uid": "aws-news-devops-20261217-03-8f595a29c84e020f",
-    "updateDate": "2026-12-17T17:07:35Z",
-    "titleText": "3. Amazon Aurora DSQL agora oferece suporte a pontos de salvamento",
-    "mainText": "Notícia 3 de 5, impacto médio. Amazon Aurora DSQL agora oferece suporte a pontos de salvamento. O Amazon Aurora DSQL agora oferece suporte a pontos de salvamento com os comandos SAVEPOINT, RELEASE SAVEPOINT e ROLLBACK TO SAVEPOINT do Postgre S Q L. Você pode desfazer parte de uma transação ou se recuperar de um erro sem reiniciar a transação inteira. Um savepoint marca um ponto dentro de uma transação. Por que importa: Afeta camada de dados/persistência das aplicações. Sinais: Custo / preço.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/"
+    "uid": "aws-news-devops-20261218-03-f0e0c68621422bab",
+    "updateDate": "2026-12-18T16:38:29Z",
+    "titleText": "3. AWS CloudFormation apresenta alias de pilha para simplificar a renomeação de pilha",
+    "mainText": "Notícia 3 de 5, impacto alto. AWS Cloud Formation apresenta alias de pilha para simplificar a renomeação de pilha. O AWS Cloud Formation agora oferece suporte a alias de pilha, uma maneira simples de renomear suas pilhas sem alterar os recursos que elas gerenciam. Você pode dar um novo nome a qualquer pilha existente em uma única etapa e atualizar esse nome quantas vezes precisar. Isso lhe dá flexibilidade para alinhar suas pilhas com novas convenções de nomenclatura, estruturas de equipe e prioridades de negócios à medida que sua organização evolui. Por que importa: Afeta provisionamento e pipelines de deploy. Sinais: Custo / preço.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/"
   },
   {
-    "uid": "aws-news-devops-20261217-04-061bcb23fd108c27",
-    "updateDate": "2026-12-17T17:06:35Z",
-    "titleText": "4. O Amazon FSx for OpenZFS agora oferece suporte a até 16 vezes mais volumes por sistema de",
-    "mainText": "Notícia 4 de 5, impacto médio. O Amazon FSx for OpenZFS agora oferece suporte a até 16 vezes mais volumes por sistema de arquivos e até 20 vezes mais cotas de usuários e grupos por volume. O Amazon FSx for OpenZFS está aumentando o número máximo de volumes por sistema de arquivos em até 16 vezes, e as cotas de usuários e grupos por volume em até 20 vezes, permitindo que você execute ainda mais cargas de trabalho em seus sistemas de arquivos para simplificar a administração e otimizar custos. O Amazon FSx for OpenZFS oferece armazenamento de arquivos compartilhado, totalmente gerenciado e econômico, com tecnologia do popular sistema de arquivos OpenZFS. Os volumes permitem isolar dados em um sistema de arquivos com suas próprias cotas de armazenamento, compactação e configurações de exportação NFS. Por que importa: Impacta armazenamento, backup e retenção. Tem efeito em custo/governança da conta. Sinais: Performance / limites.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/"
+    "uid": "aws-news-devops-20261218-04-398a812bfc32eea5",
+    "updateDate": "2026-12-18T16:37:29Z",
+    "titleText": "4. Anúncio de grupos de clusters de banco de dados para Amazon Aurora PostgreSQL (visualização)",
+    "mainText": "Notícia 4 de 5, impacto médio. Anúncio de grupos de clusters de banco de dados para Amazon Aurora Postgre S Q L (visualização). Hoje, a AWS anuncia a visualização de grupos de clusters de banco de dados para Amazon Aurora Postgre S Q L, um novo recurso para gerenciar vários clusters de banco de dados como um grupo, simplificando as operações e o dimensionamento, preservando ao mesmo tempo a flexibilidade e o controle de clusters de bancos de dados independentes. Com o grupo de clusters de banco de dados, você pode coordenar operações em clusters de bancos de dados relacionados, incluindo atualizações contínuas de versões secundárias, manutenção, monitoramento e backups que os restauram para um ponto consistente no tempo, facilitando a manutenção de seus clusters de bancos de dados atualizados. Por que importa: Afeta camada de dados/persistência das aplicações. Ferramental de operação do dia a dia. Sinais: Custo / preço.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview"
   },
   {
-    "uid": "aws-news-devops-20261217-05-412f956f3138520f",
-    "updateDate": "2026-12-17T17:05:35Z",
-    "titleText": "5. Amazon SES agora ajuda a identificar respostas automáticas em notificações de eventos",
-    "mainText": "Notícia 5 de 5, impacto baixo. Amazon SES agora ajuda a identificar respostas automáticas em notificações de eventos. O Amazon Simple Email Service (SES) agora ajuda a identificar respostas automáticas, como mensagens de ausência temporária, por meio de um novo subtipo de devolução. Anteriormente, o SES relatava uma resposta automática da mesma forma que um problema de entrega temporária, o que tornava difícil saber se um e-mail realmente chegou ao destinatário. O novo subtipo de rejeição AutoReply relatado no tipo de rejeição transitória agora pode ser usado para informar se um e-mail é uma resposta automática. Por que importa: Afeta funções serverless e o barramento de eventos/filas.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/"
+    "uid": "aws-news-devops-20261218-05-0b842dea79a20115",
+    "updateDate": "2026-12-18T16:36:29Z",
+    "titleText": "5. Ambientes provisionados do Amazon MWAA agora disponíveis na AWS GovCloud (EUA)",
+    "mainText": "Notícia 5 de 5, impacto médio. Ambientes provisionados do Amazon MWAA agora disponíveis na AWS GovCloud (EUA). Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Os ambientes provisionados agora estão disponíveis em AWS GovCloud (Leste dos EUA) e AWS GovCloud (Oeste dos EUA), juntando-se ao Amazon MWAA Serverless, que já está disponível em ambas as regiões. Essa expansão ajuda agências governamentais e setores regulamentados a orquestrar fluxos de trabalho em escala na AWS GovCloud (EUA) usando o Apache Airflow. Você pode criar ambientes provisionados do Amazon MWAA na região AWS GovCloud (EUA) usando o AWS Management Console, AWS CLI, AWS SDKs e AWS Cloud Formation. Por que importa: Afeta funções serverless e o barramento de eventos/filas. Afeta provisionamento e pipelines de deploy.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/"
   }
 ]
