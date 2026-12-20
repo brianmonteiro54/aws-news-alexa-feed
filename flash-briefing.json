@@ -1,35 +1,35 @@
 [
   {
-    "uid": "aws-news-devops-20261219-01-ab0b3782207eb800",
-    "updateDate": "2026-12-19T15:46:01Z",
+    "uid": "aws-news-devops-20261220-01-ab0b3782207eb800",
+    "updateDate": "2026-12-20T16:01:38Z",
     "titleText": "1. Instâncias G7 do Amazon EC2 agora disponíveis na região AWS GovCloud (EUA-Oeste)",
     "mainText": "Notícia 1 de 5, impacto médio. Instâncias G7 do Amazon EC2 agora disponíveis na região AWS GovCloud (EUA-Oeste). As instâncias G7 do Amazon Elastic Compute Cloud (Amazon EC2) com tecnologia de GPUs NVIDIA RTX PRO 4500 Blackwell Server Edition já estão disponíveis na região AWS GovCloud (EUA-Oeste). As instâncias G7 oferecem desempenho de inferência de IA de até 4,6x e desempenho gráfico de até 2,1 vezes em comparação com instâncias G6. As instâncias G7 também oferecem desempenho mais rápido para cargas de trabalho de análise de dados aceleradas por GPU. Por que importa: Afeta a camada de compute e capacidade dos nós. Ferramental de operação do dia a dia. Sinais: Performance / limites.",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/"
   },
   {
-    "uid": "aws-news-devops-20261219-02-752b31fd336009eb",
-    "updateDate": "2026-12-19T15:45:01Z",
+    "uid": "aws-news-devops-20261220-02-752b31fd336009eb",
+    "updateDate": "2026-12-20T16:00:38Z",
     "titleText": "2. Funções duráveis do AWS Lambda agora oferecem suporte à interrupção de execuções em massa",
     "mainText": "Notícia 2 de 5, impacto médio. Funções duráveis do AWS Lambda agora oferecem suporte à interrupção de execuções em massa. As funções duráveis do AWS Lambda agora oferecem suporte à interrupção de execuções duráveis em massa. Quando um bug ou incidente operacional resulta na necessidade de interromper diversas execuções duráveis, agora você pode interromper um conjunto de execuções com uma única solicitação de API, simplificando as operações durante a execução em escala na produção. Com as funções duráveis do Lambda, você pode criar aplicativos resilientes de várias etapas e fluxos de trabalho de IA que são executados por até um ano, com pontos de verificação integrados e novas tentativas automáticas. Por que importa: Afeta funções serverless e o barramento de eventos/filas. Sinais: API / automação.",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/"
   },
   {
-    "uid": "aws-news-devops-20261219-03-d9f0fcc412c6f9d8",
-    "updateDate": "2026-12-19T15:44:01Z",
+    "uid": "aws-news-devops-20261220-03-d9f0fcc412c6f9d8",
+    "updateDate": "2026-12-20T15:59:38Z",
     "titleText": "3. Amazon Aurora DSQL agora oferece suporte a gatilhos PostgreSQL",
     "mainText": "Notícia 3 de 5, impacto médio. Amazon Aurora DSQL agora oferece suporte a gatilhos Postgre S Q L. O Amazon Aurora DSQL agora oferece suporte a gatilhos Postgre S Q L. Um gatilho executa uma função automaticamente quando um INSERT, UPDATE ou DELETE altera uma tabela ou visualização. Você pode executar um gatilho antes ou depois da operação, uma vez para cada linha modificada ou uma vez para cada instrução e usar gatilhos INSTEAD OF nas visualizações. Por que importa: Afeta camada de dados/persistência das aplicações. Sinais: Custo / preço.",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/"
   },
   {
-    "uid": "aws-news-devops-20261219-04-ce2a3d1f35df0563",
-    "updateDate": "2026-12-19T15:43:01Z",
+    "uid": "aws-news-devops-20261220-04-ce2a3d1f35df0563",
+    "updateDate": "2026-12-20T15:58:38Z",
     "titleText": "4. AWS Control Tower AFT 1.25.0 adiciona AWS European Sovereign Cloud e controles de segurança",
     "mainText": "Notícia 4 de 5, impacto médio. AWS Control Tower AFT 1.25.0 adiciona AWS European Sovereign Cloud e controles de segurança. O AWS Control Tower Account Factory para Térraform (AFT) já está disponível na AWS European Sovereign Cloud. AFT é uma solução AWS que automatiza o provisionamento e personalização de contas em ambientes AWS Control Tower usando Térraform. A versão 1.25.0 adiciona dois recursos ao método de vendas das organizações, onde a AFT cria contas por meio do AWS Organizations. Por que importa: Tem efeito em custo/governança da conta. Afeta provisionamento e pipelines de deploy.",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/"
   },
   {
-    "uid": "aws-news-devops-20261219-05-60823cb0a471f6ed",
-    "updateDate": "2026-12-19T15:42:01Z",
+    "uid": "aws-news-devops-20261220-05-60823cb0a471f6ed",
+    "updateDate": "2026-12-20T15:57:38Z",
     "titleText": "5. Amazon Aurora DSQL agora oferece suporte ao peering de cluster multirregional de três ativos",
     "mainText": "Notícia 5 de 5, impacto médio. Amazon Aurora DSQL agora oferece suporte ao peering de cluster multirregional de três ativos. O Amazon Aurora DSQL agora oferece suporte ao peering de cluster multirregional de três ativos. Cada uma das três regiões com peering tem seu próprio endpoint e uma cópia completa dos seus dados, e os aplicativos em todas as três regiões leem e gravam em um banco de dados altamente consistente. Até agora, um cluster multirregional tinha duas regiões pares e uma região testemunha, que armazena logs de transações criptografadas, mas não tem endpoint nem acesso a dados. Por que importa: Afeta camada de dados/persistência das aplicações.",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/"
