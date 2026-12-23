@@ -1,37 +1,30 @@
 [
   {
-    "uid": "aws-news-devops-20261222-01-6d24884156d46512",
-    "updateDate": "2026-12-22T17:55:06Z",
-    "titleText": "1. Amazon VPC agora oferece suporte a limites de regras personalizadas para grupos de segurança",
-    "mainText": "Notícia 1 de 5, impacto médio. Amazon VPC agora oferece suporte a limites de regras personalizadas para grupos de segurança individuais. O Amazon Virtual Private Cloud (Amazon VPC) agora permite configurar o número máximo de regras de entrada ou saída para cada grupo de segurança. Dessa forma, você pode configurar diferentes limites de regras em diferentes grupos de segurança. Um grupo de segurança atua como um firewall virtual para suas instâncias EC2 e outros recursos da AWS dentro de sua VPC para controlar o tráfego de entrada e saída. Por que importa: Impacta topologia de rede e exposição de serviços. Afeta a camada de compute e capacidade dos nós.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/"
+    "uid": "aws-news-devops-20261223-01-8d509094c492b60e",
+    "updateDate": "2026-12-23T17:48:23Z",
+    "titleText": "1. As tabelas do Amazon S3 agora oferecem suporte à gravação de linhas diretamente nas tabelas do",
+    "mainText": "Notícia 1 de 4, impacto médio. As tabelas do Amazon S3 agora oferecem suporte à gravação de linhas diretamente nas tabelas do Apache Iceberg em nove regiões adicionais da AWS. Agora você pode transmitir linhas diretamente para tabelas do Apache Iceberg nas tabelas do Amazon S3 em nove regiões adicionais da AWS: Oeste dos EUA (Norte da Califórnia), Canadá (Central), Ásia-Pacífico (Hong Kong, Hyderabad, Malásia, Osaka, Tailândia) e Europa (Milão, Espanha). Com a ingestão direta de streaming, seus aplicativos, dispositivos e serviços podem gravar linhas em tabelas Iceberg com uma única chamada de API, sem executar a infraestrutura de ingestão. Por que importa: Afeta camada de dados/persistência das aplicações. Impacta armazenamento, backup e retenção. Sinais: Custo / preço.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/"
   },
   {
-    "uid": "aws-news-devops-20261222-02-5e4d1ba2535a2056",
-    "updateDate": "2026-12-22T17:54:06Z",
-    "titleText": "2. Claude Sonnet 5.6 e Claude Opus 5.6 já estão disponíveis no Amazon Bedrock na AWS GovCloud (EUA)",
-    "mainText": "Notícia 2 de 5, impacto baixo. Claude Sonnet 5.6 e Claude Opus 5.6 já estão disponíveis no Amazon Bédrock na AWS GovCloud (EUA). A AWS agora oferece Claude Sonnet 5.6 e Claude Opus 5.6, os modelos Claude mais recentes para codificação diária e trabalho profissional, no Amazon Bédrock nas regiões AWS GovCloud (EUA-Oeste) e AWS GovCloud (EUA-Leste). Claude Sonnet 5.6 está disponível para o público geral e Claude Opus 5.6 está disponível para clientes qualificados. Claude Opus 5.6 é o modelo Claude Opus mais inteligente para codificação complexa e trabalho profissional. Por que importa: Relevância indireta: produtividade/IA, não infraestrutura. Sinais: Disponibilidade geral (GA).",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/"
+    "uid": "aws-news-devops-20261223-02-a3e2e96804b62b09",
+    "updateDate": "2026-12-23T17:47:23Z",
+    "titleText": "2. Os arquivos do Amazon S3 agora estão disponíveis na AWS European Sovereign Cloud",
+    "mainText": "Notícia 2 de 4, impacto baixo. Os arquivos do Amazon S3 agora estão disponíveis na AWS European Sovereign Cloud. Os arquivos do Amazon S3 já estão disponíveis na Nuvem Soberana Europeia da AWS. O S3 Files oferece um sistema de arquivos compartilhado que conecta qualquer recurso de computação da AWS diretamente aos seus dados no Amazon S3. Isso significa que aplicativos, agentes e equipes baseados em arquivos agora podem acessar e trabalhar com seus dados S3 como um sistema de arquivos usando as ferramentas das quais já dependem. Por que importa: Impacta armazenamento, backup e retenção.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/"
   },
   {
-    "uid": "aws-news-devops-20261222-03-4706543c8dabc1bc",
-    "updateDate": "2026-12-22T17:53:06Z",
-    "titleText": "3. AWS Deadline Cloud agora inclui custos de trabalhadores ociosos no explorador de uso e no",
-    "mainText": "Notícia 3 de 5, impacto baixo. AWS Deadline Cloud agora inclui custos de trabalhadores ociosos no explorador de uso e no gerenciador de orçamento. O AWS Deadline Cloud agora rastreia os custos computacionais dos trabalhadores acumulados fora das sessões de trabalho, incluindo inicialização, desligamento e tempo ocioso entre sessões. Deadline Cloud é um serviço totalmente gerenciado que ajuda as equipes a executar cargas de trabalho com uso intensivo de computação para efeitos visuais, animação, design de produto, simulação e jogos. Anteriormente, os relatórios de custos do Deadline Cloud capturavam apenas custos de computação durante sessões de trabalho ativas. Por que importa: Anúncio geral da AWS, sem efeito direto no seu stack.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/"
+    "uid": "aws-news-devops-20261223-03-60689d0ba66e68d2",
+    "updateDate": "2026-12-23T17:46:23Z",
+    "titleText": "3. Amazon Cognito agora oferece suporte a branding de login gerenciado compartilhado",
+    "mainText": "Notícia 3 de 4, impacto baixo. Amazon Cognito agora oferece suporte a branding de login gerenciado compartilhado. O Amazon Cognito agora oferece suporte à atribuição de um estilo de marca de login gerenciado e um conjunto de documentos de termos para vários clientes de aplicativos (clientes de aplicativos) em um grupo de usuários. O Amazon Cognito ajuda você a adicionar inscrição, login e controle de acesso às suas aplicações web, aplicações móveis e agentes de IA. O login gerenciado oferece páginas de autenticação prontas para uso que o Cognito hospeda e protege, e você pode personalizá-las para corresponder ao seu aplicativo sem criar sua própria UI. Por que importa: Afeta provisionamento e pipelines de deploy. Ferramental de operação do dia a dia.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/"
   },
   {
-    "uid": "aws-news-devops-20261222-04-b68922e109ba0668",
-    "updateDate": "2026-12-22T17:52:06Z",
-    "titleText": "4. Cliente Amazon Connect adiciona 50 novas vozes para autoatendimento de agentes",
-    "mainText": "Notícia 4 de 5, impacto baixo. Cliente Amazon Connect adiciona 50 novas vozes para autoatendimento de agentes. O Amazon Connect Customer adiciona 50 novas vozes para autoatendimento de agentes em 36 localidades existentes, elevando o total para mais de 200 opções de voz. Com este lançamento, você pode oferecer conversas naturais nos idiomas de preferência de seus clientes, com uma gama mais ampla de vozes humanas para refletir sua marca. Por que importa: Anúncio geral da AWS, sem efeito direto no seu stack.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/"
-  },
-  {
-    "uid": "aws-news-devops-20261222-05-422a0464064b801a",
-    "updateDate": "2026-12-22T17:51:06Z",
-    "titleText": "5. Os perfis de cliente do Amazon Connect agora oferecem suporte à resiliência global do cliente do",
-    "mainText": "Notícia 5 de 5, impacto baixo. Os perfis de cliente do Amazon Connect agora oferecem suporte à resiliência global do cliente do Amazon Connect. Os perfis de cliente do Amazon Connect oferecem suporte à resiliência global para os dados do cliente armazenados no Amazon Connect Customer. Você configura perfis de cliente uma vez na região de origem e o serviço copia a configuração do perfil do cliente, as definições de atributos calculados e os layouts para a região de réplica. Os dados de perfil são replicados em ambas as direções, para que os representantes em qualquer região tenham uma visão consistente dos mesmos perfis de clientes no espaço de trabalho do agente. Por que importa: Anúncio geral da AWS, sem efeito direto no seu stack.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/"
+    "uid": "aws-news-devops-20261223-04-3c5252afacf6c5a1",
+    "updateDate": "2026-12-23T17:45:23Z",
+    "titleText": "4. AWS Account Management agora oferece suporte à reabertura de contas de autoatendimento",
+    "mainText": "Notícia 4 de 4, impacto baixo. AWS Account Management agora oferece suporte à reabertura de contas de autoatendimento. Hoje, o AWS Account Management anuncia a reabertura de contas de autoatendimento para contas da AWS. Agora você pode reabrir uma conta autônoma, de gerenciamento ou de membro que você mesmo fechou durante o período pós-fechamento. Anteriormente, você precisava entrar em contato com o AWS Support para reabrir uma conta encerrada. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Ferramental de operação do dia a dia.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/"
   }
 ]
