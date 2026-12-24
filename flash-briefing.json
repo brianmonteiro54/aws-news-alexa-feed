@@ -1,30 +1,23 @@
 [
   {
-    "uid": "aws-news-devops-20261223-01-8d509094c492b60e",
-    "updateDate": "2026-12-23T17:48:23Z",
-    "titleText": "1. As tabelas do Amazon S3 agora oferecem suporte à gravação de linhas diretamente nas tabelas do",
-    "mainText": "Notícia 1 de 4, impacto médio. As tabelas do Amazon S3 agora oferecem suporte à gravação de linhas diretamente nas tabelas do Apache Iceberg em nove regiões adicionais da AWS. Agora você pode transmitir linhas diretamente para tabelas do Apache Iceberg nas tabelas do Amazon S3 em nove regiões adicionais da AWS: Oeste dos EUA (Norte da Califórnia), Canadá (Central), Ásia-Pacífico (Hong Kong, Hyderabad, Malásia, Osaka, Tailândia) e Europa (Milão, Espanha). Com a ingestão direta de streaming, seus aplicativos, dispositivos e serviços podem gravar linhas em tabelas Iceberg com uma única chamada de API, sem executar a infraestrutura de ingestão. Por que importa: Afeta camada de dados/persistência das aplicações. Impacta armazenamento, backup e retenção. Sinais: Custo / preço.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/"
+    "uid": "aws-news-devops-20261224-01-3eb1adfcfcbadc24",
+    "updateDate": "2026-12-24T17:37:11Z",
+    "titleText": "1. Amazon ECS Service Connect agora oferece suporte ao modo FIPS para comunicação entre serviços",
+    "mainText": "Notícia 1 de 3, impacto alto. Amazon ECS Service Connect agora oferece suporte ao modo FIPS para comunicação entre serviços. O Amazon Elastic Container Service (Amazon ECS) Service Connect agora oferece suporte ao modo Federal Information Processing Standard (FIPS) em instâncias gerenciadas do AWS Fárgate, Amazon EC2 e Amazon ECS. Se você tiver requisitos FIPS, como cargas de trabalho sujeitas ao Programa Federal de Gerenciamento de Riscos e Autorização (FedRAMP), agora poderá usar o Service Connect para conectar seus serviços e criptografar o tráfego entre eles usando apenas conjuntos de criptografia aprovados pelo FIPS. Por que importa: Impacta o plano de execução de containers (ECS/ECR/Fárgate). Mexe com postura de segurança/permissões - revise antes de propagar. Sinais: API / automação.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/"
   },
   {
-    "uid": "aws-news-devops-20261223-02-a3e2e96804b62b09",
-    "updateDate": "2026-12-23T17:47:23Z",
-    "titleText": "2. Os arquivos do Amazon S3 agora estão disponíveis na AWS European Sovereign Cloud",
-    "mainText": "Notícia 2 de 4, impacto baixo. Os arquivos do Amazon S3 agora estão disponíveis na AWS European Sovereign Cloud. Os arquivos do Amazon S3 já estão disponíveis na Nuvem Soberana Europeia da AWS. O S3 Files oferece um sistema de arquivos compartilhado que conecta qualquer recurso de computação da AWS diretamente aos seus dados no Amazon S3. Isso significa que aplicativos, agentes e equipes baseados em arquivos agora podem acessar e trabalhar com seus dados S3 como um sistema de arquivos usando as ferramentas das quais já dependem. Por que importa: Impacta armazenamento, backup e retenção.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/"
+    "uid": "aws-news-devops-20261224-02-12609dcc644ae9a2",
+    "updateDate": "2026-12-24T17:36:11Z",
+    "titleText": "2. A nova experiência da AWS agora coloca construtores em quatro regiões adicionais da AWS",
+    "mainText": "Notícia 2 de 3, impacto baixo. A nova experiência da AWS agora coloca construtores em quatro regiões adicionais da AWS. A nova experiência da AWS agora está disponível em quatro regiões adicionais da AWS: Europa (Irlanda) eu-west-1, Europa (Londres) eu-west-2, Ásia-Pacífico (Mumbai) ap-south-1 e Ásia-Pacífico (Tóquio) ap-northeast-1. Com este lançamento, você pode começar a construir em uma região mais próxima de você e de seus usuários. Quando você se inscreve, a AWS atribui ao seu primeiro projeto uma região de origem com base no país em seu endereço de contato. Por que importa: Anúncio geral da AWS, sem efeito direto no seu stack.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/"
   },
   {
-    "uid": "aws-news-devops-20261223-03-60689d0ba66e68d2",
-    "updateDate": "2026-12-23T17:46:23Z",
-    "titleText": "3. Amazon Cognito agora oferece suporte a branding de login gerenciado compartilhado",
-    "mainText": "Notícia 3 de 4, impacto baixo. Amazon Cognito agora oferece suporte a branding de login gerenciado compartilhado. O Amazon Cognito agora oferece suporte à atribuição de um estilo de marca de login gerenciado e um conjunto de documentos de termos para vários clientes de aplicativos (clientes de aplicativos) em um grupo de usuários. O Amazon Cognito ajuda você a adicionar inscrição, login e controle de acesso às suas aplicações web, aplicações móveis e agentes de IA. O login gerenciado oferece páginas de autenticação prontas para uso que o Cognito hospeda e protege, e você pode personalizá-las para corresponder ao seu aplicativo sem criar sua própria UI. Por que importa: Afeta provisionamento e pipelines de deploy. Ferramental de operação do dia a dia.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/"
-  },
-  {
-    "uid": "aws-news-devops-20261223-04-3c5252afacf6c5a1",
-    "updateDate": "2026-12-23T17:45:23Z",
-    "titleText": "4. AWS Account Management agora oferece suporte à reabertura de contas de autoatendimento",
-    "mainText": "Notícia 4 de 4, impacto baixo. AWS Account Management agora oferece suporte à reabertura de contas de autoatendimento. Hoje, o AWS Account Management anuncia a reabertura de contas de autoatendimento para contas da AWS. Agora você pode reabrir uma conta autônoma, de gerenciamento ou de membro que você mesmo fechou durante o período pós-fechamento. Anteriormente, você precisava entrar em contato com o AWS Support para reabrir uma conta encerrada. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Ferramental de operação do dia a dia.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/"
+    "uid": "aws-news-devops-20261224-03-0d9b1bfb263dcb98",
+    "updateDate": "2026-12-24T17:35:11Z",
+    "titleText": "3. Atualize os WorkSpaces Traga sua própria licença (BYOL) em vigor",
+    "mainText": "Notícia 3 de 3, impacto baixo. Atualize os WorkSpaces Traga sua própria licença (BYOL) em vigor. A AWS anuncia atualizações locais para WorkSpaces Traga sua própria licença (BYOL) do Windows 11, para que os clientes possam migrar para uma versão mais recente do Windows. Os usuários mantêm seus aplicativos e dados durante a atualização. O benefício para os clientes é um caminho direto para uma versão atual do Windows nos WorkSpaces que já executam. Por que importa: Anúncio geral da AWS, sem efeito direto no seu stack.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/"
   }
 ]
