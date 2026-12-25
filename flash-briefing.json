@@ -1,23 +1,9 @@
 [
   {
-    "uid": "aws-news-devops-20261224-01-3eb1adfcfcbadc24",
-    "updateDate": "2026-12-24T17:37:11Z",
-    "titleText": "1. Amazon ECS Service Connect agora oferece suporte ao modo FIPS para comunicação entre serviços",
-    "mainText": "Notícia 1 de 3, impacto alto. Amazon ECS Service Connect agora oferece suporte ao modo FIPS para comunicação entre serviços. O Amazon Elastic Container Service (Amazon ECS) Service Connect agora oferece suporte ao modo Federal Information Processing Standard (FIPS) em instâncias gerenciadas do AWS Fárgate, Amazon EC2 e Amazon ECS. Se você tiver requisitos FIPS, como cargas de trabalho sujeitas ao Programa Federal de Gerenciamento de Riscos e Autorização (FedRAMP), agora poderá usar o Service Connect para conectar seus serviços e criptografar o tráfego entre eles usando apenas conjuntos de criptografia aprovados pelo FIPS. Por que importa: Impacta o plano de execução de containers (ECS/ECR/Fárgate). Mexe com postura de segurança/permissões - revise antes de propagar. Sinais: API / automação.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/"
-  },
-  {
-    "uid": "aws-news-devops-20261224-02-12609dcc644ae9a2",
-    "updateDate": "2026-12-24T17:36:11Z",
-    "titleText": "2. A nova experiência da AWS agora coloca construtores em quatro regiões adicionais da AWS",
-    "mainText": "Notícia 2 de 3, impacto baixo. A nova experiência da AWS agora coloca construtores em quatro regiões adicionais da AWS. A nova experiência da AWS agora está disponível em quatro regiões adicionais da AWS: Europa (Irlanda) eu-west-1, Europa (Londres) eu-west-2, Ásia-Pacífico (Mumbai) ap-south-1 e Ásia-Pacífico (Tóquio) ap-northeast-1. Com este lançamento, você pode começar a construir em uma região mais próxima de você e de seus usuários. Quando você se inscreve, a AWS atribui ao seu primeiro projeto uma região de origem com base no país em seu endereço de contato. Por que importa: Anúncio geral da AWS, sem efeito direto no seu stack.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/"
-  },
-  {
-    "uid": "aws-news-devops-20261224-03-0d9b1bfb263dcb98",
-    "updateDate": "2026-12-24T17:35:11Z",
-    "titleText": "3. Atualize os WorkSpaces Traga sua própria licença (BYOL) em vigor",
-    "mainText": "Notícia 3 de 3, impacto baixo. Atualize os WorkSpaces Traga sua própria licença (BYOL) em vigor. A AWS anuncia atualizações locais para WorkSpaces Traga sua própria licença (BYOL) do Windows 11, para que os clientes possam migrar para uma versão mais recente do Windows. Os usuários mantêm seus aplicativos e dados durante a atualização. O benefício para os clientes é um caminho direto para uma versão atual do Windows nos WorkSpaces que já executam. Por que importa: Anúncio geral da AWS, sem efeito direto no seu stack.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/"
+    "uid": "aws-news-devops-20261225-01-b38fa64e2ce6e847",
+    "updateDate": "2026-12-25T17:34:47Z",
+    "titleText": "1. Instâncias M8a do Amazon EC2 agora disponíveis na região Europa (Londres)",
+    "mainText": "Notícia 1 de 1, impacto médio. Instâncias M8a do Amazon EC2 agora disponíveis na região Europa (Londres). A partir de hoje, as instâncias M8a do Amazon EC2 de uso geral estão disponíveis na região AWS Europa (Londres). As instâncias M8a são equipadas com processadores AMD EPYC de 5ª geração (anteriormente codinome Turin) com frequência máxima de 4,5 GHz, oferecem desempenho até 30% maior e preço-desempenho até 19% melhor em comparação com instâncias M7a. As instâncias M8a oferecem 45% mais largura de banda de memória em comparação com as instâncias M7a, tornando-as ideais até mesmo para cargas de trabalho sensíveis à latência. Por que importa: Afeta a camada de compute e capacidade dos nós. Ferramental de operação do dia a dia. Sinais: Performance / limites.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/"
   }
 ]
