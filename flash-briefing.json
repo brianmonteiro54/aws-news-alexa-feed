@@ -1,7 +1,7 @@
 [
   {
-    "uid": "aws-news-devops-20261225-01-b38fa64e2ce6e847",
-    "updateDate": "2026-12-25T17:34:47Z",
+    "uid": "aws-news-devops-20261226-01-b38fa64e2ce6e847",
+    "updateDate": "2026-12-26T16:48:41Z",
     "titleText": "1. Instâncias M8a do Amazon EC2 agora disponíveis na região Europa (Londres)",
     "mainText": "Notícia 1 de 1, impacto médio. Instâncias M8a do Amazon EC2 agora disponíveis na região Europa (Londres). A partir de hoje, as instâncias M8a do Amazon EC2 de uso geral estão disponíveis na região AWS Europa (Londres). As instâncias M8a são equipadas com processadores AMD EPYC de 5ª geração (anteriormente codinome Turin) com frequência máxima de 4,5 GHz, oferecem desempenho até 30% maior e preço-desempenho até 19% melhor em comparação com instâncias M7a. As instâncias M8a oferecem 45% mais largura de banda de memória em comparação com as instâncias M7a, tornando-as ideais até mesmo para cargas de trabalho sensíveis à latência. Por que importa: Afeta a camada de compute e capacidade dos nós. Ferramental de operação do dia a dia. Sinais: Performance / limites.",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/"
