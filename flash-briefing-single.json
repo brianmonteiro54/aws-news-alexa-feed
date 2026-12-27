@@ -1,7 +1,7 @@
 {
-  "uid": "aws-news-devops-resumo-20261226T1648",
-  "updateDate": "2026-12-26T16:48:41Z",
-  "titleText": "Novidades AWS para DevOps: ultimas 48h",
-  "mainText": "Encontrei 1 novidade da AWS nas últimas 48 horas, em ordem de impacto para o seu ambiente de DevOps. Observação: não houve publicações nas últimas 24 horas, então ampliei a busca para 48 horas. Notícia 1, impacto médio. Instâncias M8a do Amazon EC2 agora disponíveis na região Europa (Londres). A partir de hoje, as instâncias M8a do Amazon EC2 de uso geral estão disponíveis na região AWS Europa (Londres). As instâncias M8a são equipadas com processadores AMD EPYC de 5ª geração (anteriormente codinome Turin) com frequência máxima de 4,5 GHz, oferecem Por que importa: Afeta a camada de compute e capacidade dos nós. Ferramental de operação do dia a dia. Sinais: Performance / limites. Esse foi o resumo das novidades da AWS. Bom trabalho.",
+  "uid": "aws-news-devops-resumo-20261227T1718",
+  "updateDate": "2026-12-27T17:18:57Z",
+  "titleText": "Novidades AWS para DevOps: ultimas 72h",
+  "mainText": "Encontrei 1 novidade da AWS nas últimas 72 horas, em ordem de impacto para o seu ambiente de DevOps. Observação: não houve publicações nas últimas 24 horas, então ampliei a busca para 72 horas. Notícia 1, impacto médio. Instâncias M8a do Amazon EC2 agora disponíveis na região Europa (Londres). A partir de hoje, as instâncias M8a do Amazon EC2 de uso geral estão disponíveis na região AWS Europa (Londres). As instâncias M8a são equipadas com processadores AMD EPYC de 5ª geração (anteriormente codinome Turin) com frequência máxima de 4,5 GHz, oferecem Por que importa: Afeta a camada de compute e capacidade dos nós. Ferramental de operação do dia a dia. Sinais: Performance / limites. Esse foi o resumo das novidades da AWS. Bom trabalho.",
   "redirectionUrl": "https://aws.amazon.com/new/"
 }
