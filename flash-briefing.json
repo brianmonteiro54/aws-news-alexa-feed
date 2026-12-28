@@ -1,9 +1,16 @@
 [
   {
-    "uid": "aws-news-devops-20261227-01-b38fa64e2ce6e847",
-    "updateDate": "2026-12-27T17:18:57Z",
-    "titleText": "1. Instâncias M8a do Amazon EC2 agora disponíveis na região Europa (Londres)",
-    "mainText": "Notícia 1 de 1, impacto médio. Instâncias M8a do Amazon EC2 agora disponíveis na região Europa (Londres). A partir de hoje, as instâncias M8a do Amazon EC2 de uso geral estão disponíveis na região AWS Europa (Londres). As instâncias M8a são equipadas com processadores AMD EPYC de 5ª geração (anteriormente codinome Turin) com frequência máxima de 4,5 GHz, oferecem desempenho até 30% maior e preço-desempenho até 19% melhor em comparação com instâncias M7a. As instâncias M8a oferecem 45% mais largura de banda de memória em comparação com as instâncias M7a, tornando-as ideais até mesmo para cargas de trabalho sensíveis à latência. Por que importa: Afeta a camada de compute e capacidade dos nós. Ferramental de operação do dia a dia. Sinais: Performance / limites.",
-    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/"
+    "uid": "aws-news-devops-20261228-01-6daf699d73de2267",
+    "updateDate": "2026-12-28T21:25:59Z",
+    "titleText": "1. AWS IoT Core agora oferece suporte a certificados de servidor P-384 para domínios personalizados",
+    "mainText": "Notícia 1 de 2, impacto baixo. AWS IoT Core agora oferece suporte a certificados de servidor P-384 para domínios personalizados. O AWS IoT Core agora oferece suporte a certificados de servidor que usam as chaves P-384 do Elliptic Curve Digital Signature Algorithm (ECDSA) para domínios personalizados. Com domínios personalizados, seus dispositivos se conectam ao AWS IoT Core por meio de um nome de domínio de sua propriedade, usando um certificado de servidor fornecido por você. Os certificados P-384 melhoram a postura de segurança dos seus domínios personalizados, ajudando você a proteger melhor as conexões dos dispositivos e a atender aos requisitos de segurança e conformidade que exigem o P-384. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Sinais: Segurança.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/"
+  },
+  {
+    "uid": "aws-news-devops-20261228-02-947806933099818e",
+    "updateDate": "2026-12-28T21:24:59Z",
+    "titleText": "2. AWS Quick traz automação de fluxos, pesquisa, agentes atualizados e uma nova experiência web",
+    "mainText": "Notícia 2 de 2, impacto baixo. AWS Quick traz automação de fluxos, pesquisa, agentes atualizados e uma nova experiência web para AWS GovCloud (EUA-Oeste). AWS Quick Flows, pesquisa e agentes de chat atualizados agora estão disponíveis na região AWS GovCloud (EUA-Oeste). Este lançamento se baseia nos painéis, agentes de chat e perguntas e respostas de dados que os clientes Quick na região AWS GovCloud (Oeste dos EUA) já usam. Com o Flows, você descreve um processo no chat e o Quick cria uma automação que pode ser executada sob demanda ou de acordo com uma programação. Por que importa: Relevância indireta: produtividade/IA, não infraestrutura.",
+    "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/"
   }
 ]
