@@ -1,7 +1,7 @@
 [
   {
-    "uid": "aws-news-devops-20261230-01-f940c5809bba6e4c",
-    "updateDate": "2026-12-30T18:21:35Z",
+    "uid": "aws-news-devops-20261231-01-f940c5809bba6e4c",
+    "updateDate": "2026-12-31T18:33:51Z",
     "titleText": "1. O Amazon EC2 oferece suporte a organizações e UOs em AMIs permitidas",
     "mainText": "Notícia 1 de 1, impacto alto. O Amazon EC2 oferece suporte a organizações e UOs em AMIs permitidas. O Amazon EC2 agora permite que os clientes carimbem o caminho de sua organização em Amazon Machine Images (AMIs) e usem esse caminho em AMIs permitidas para listar AMIs de uma organização ou unidades organizacionais (OUs). Isso facilita a aplicação da governança da AMI em escala por meio de uma única configuração, em vez de gerenciar uma lista de listas de contas individuais. Os clientes podem ativar o carimbo do caminho da organização, e o EC2 adicionará o caminho da organização da conta proprietária em cada nova AMI criada naquela região. Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Afeta a camada de compute e capacidade dos nós. Sinais: Custo / preço.",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/"
