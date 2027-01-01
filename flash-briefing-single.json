@@ -1,7 +1,7 @@
 {
-  "uid": "aws-news-devops-resumo-20261231T1833",
-  "updateDate": "2026-12-31T18:33:51Z",
-  "titleText": "Novidades AWS para DevOps: ultimas 48h",
-  "mainText": "Encontrei 1 novidade da AWS nas últimas 48 horas, em ordem de impacto para o seu ambiente de DevOps. 1 merece sua atenção hoje. Observação: não houve publicações nas últimas 24 horas, então ampliei a busca para 48 horas. Notícia 1, impacto alto. O Amazon EC2 oferece suporte a organizações e UOs em AMIs permitidas. O Amazon EC2 agora permite que os clientes carimbem o caminho de sua organização em Amazon Machine Images (AMIs) e usem esse caminho em AMIs permitidas para listar AMIs de uma organização ou unidades organizacionais (OUs). Isso facilita a aplicação da Por que importa: Mexe com postura de segurança/permissões - revise antes de propagar. Afeta a camada de compute e capacidade dos nós. Sinais: Custo / preço. Esse foi o resumo das novidades da AWS. Bom trabalho.",
+  "uid": "aws-news-devops-resumo-20270101T1847",
+  "updateDate": "2027-01-01T18:47:44Z",
+  "titleText": "Novidades AWS para DevOps: ultimas 24h",
+  "mainText": "Encontrei 1 novidade da AWS nas últimas 24 horas, em ordem de impacto para o seu ambiente de DevOps. Notícia 1, impacto baixo. O cliente Amazon Connect agora oferece suporte a níveis de proficiência de 0 a 10. O Amazon Connect Customer agora oferece suporte a níveis de proficiência de agente de 0 a 10, até 1 a 5. Com o roteamento baseado na proficiência do agente, os contact centers podem associar cada contato a um agente com o nível certo de conhecimento em uma Por que importa: Anúncio geral da AWS, sem efeito direto no seu stack. Esse foi o resumo das novidades da AWS. Bom trabalho.",
   "redirectionUrl": "https://aws.amazon.com/new/"
 }
