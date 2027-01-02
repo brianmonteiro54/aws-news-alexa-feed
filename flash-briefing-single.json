@@ -1,7 +1,7 @@
 {
-  "uid": "aws-news-devops-resumo-20270101T1847",
-  "updateDate": "2027-01-01T18:47:44Z",
-  "titleText": "Novidades AWS para DevOps: ultimas 24h",
-  "mainText": "Encontrei 1 novidade da AWS nas últimas 24 horas, em ordem de impacto para o seu ambiente de DevOps. Notícia 1, impacto baixo. O cliente Amazon Connect agora oferece suporte a níveis de proficiência de 0 a 10. O Amazon Connect Customer agora oferece suporte a níveis de proficiência de agente de 0 a 10, até 1 a 5. Com o roteamento baseado na proficiência do agente, os contact centers podem associar cada contato a um agente com o nível certo de conhecimento em uma Por que importa: Anúncio geral da AWS, sem efeito direto no seu stack. Esse foi o resumo das novidades da AWS. Bom trabalho.",
+  "uid": "aws-news-devops-resumo-20270102T1719",
+  "updateDate": "2027-01-02T17:19:57Z",
+  "titleText": "Novidades AWS para DevOps: ultimas 48h",
+  "mainText": "Encontrei 1 novidade da AWS nas últimas 48 horas, em ordem de impacto para o seu ambiente de DevOps. Observação: não houve publicações nas últimas 24 horas, então ampliei a busca para 48 horas. Notícia 1, impacto baixo. O cliente Amazon Connect agora oferece suporte a níveis de proficiência de 0 a 10. O Amazon Connect Customer agora oferece suporte a níveis de proficiência de agente de 0 a 10, até 1 a 5. Com o roteamento baseado na proficiência do agente, os contact centers podem associar cada contato a um agente com o nível certo de conhecimento em uma Por que importa: Anúncio geral da AWS, sem efeito direto no seu stack. Esse foi o resumo das novidades da AWS. Bom trabalho.",
   "redirectionUrl": "https://aws.amazon.com/new/"
 }

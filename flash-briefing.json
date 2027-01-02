@@ -1,7 +1,7 @@
 [
   {
-    "uid": "aws-news-devops-20270101-01-c235b3acfbb13d3f",
-    "updateDate": "2027-01-01T18:47:44Z",
+    "uid": "aws-news-devops-20270102-01-c235b3acfbb13d3f",
+    "updateDate": "2027-01-02T17:19:57Z",
     "titleText": "1. O cliente Amazon Connect agora oferece suporte a níveis de proficiência de 0 a 10",
     "mainText": "Notícia 1 de 1, impacto baixo. O cliente Amazon Connect agora oferece suporte a níveis de proficiência de 0 a 10. O Amazon Connect Customer agora oferece suporte a níveis de proficiência de agente de 0 a 10, até 1 a 5. Com o roteamento baseado na proficiência do agente, os contact centers podem associar cada contato a um agente com o nível certo de conhecimento em uma habilidade necessária, ajudando a reduzir transferências e tempos de atendimento. Os níveis expandidos proporcionam aos gerentes um controle mais refinado para diferenciar entre novos contratados e especialistas na mesma habilidade. Por que importa: Anúncio geral da AWS, sem efeito direto no seu stack.",
     "redirectionUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/"
